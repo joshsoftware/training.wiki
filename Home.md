@@ -2,3 +2,12 @@
 
 * Introduction - @gautamrege
 * [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
+* [RVM - @sahilbhatia](https://github.com/joshsoftware/training/wiki/RVM)
+* [Sublime - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Sublime)
+* [Git, Github - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Git,-Github)
+* [Gems - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Gems-(intro))
+* [Bundler - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Bundler)
+* [CSS, SCSS - @sahilbhatia](https://github.com/joshsoftware/training/wiki/CSS,-SCSS)
+* [JS, JQuery, Coffee - @sahilbhatia](https://github.com/joshsoftware/training/wiki/JS,-JQuery,-Coffee)
+* [Asset Pipelining - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Asset-Pipeline)
+* [Popular Gems - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Popular-Gems)
