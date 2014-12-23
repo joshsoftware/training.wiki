@@ -1,4 +1,4 @@
 # Contents
 
 * Introduction - @gautamrege
-* [Classes and Modules](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
+* [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
