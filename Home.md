@@ -1,6 +1,6 @@
 # Contents
 
-* Introduction - @gautamrege
+* [Introduction - @gautamrege](Introduction)
 * [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
 * [OOPS - @pratik14](https://github.com/joshsoftware/training/wiki/Object-Oriented-Concepts)
 * [Debugging - @pratik14](https://github.com/joshsoftware/training/wiki/Debugging)
