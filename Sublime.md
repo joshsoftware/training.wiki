@@ -1,3 +1,5 @@
+- Installation
+- Default Editor
 - Customizing preferences
 - Adding projects
 - Searching (within file, across project, case, regex, etc)
