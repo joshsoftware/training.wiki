@@ -1,1 +1,0 @@
-[What & Why](https://rvm.io/rvm/basics)
