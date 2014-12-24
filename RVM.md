@@ -1,4 +1,6 @@
-- [Intro: What, Why](https://rvm.io/rvm/basics)
+- [Intro](https://rvm.io/rvm/basics)
+ - What is RVM?
+ - Why use RVM?
 - [Installation](Installation)
 - [Basic Commands](Basic-Commands)
 - [Gemsets](Gemsets)
