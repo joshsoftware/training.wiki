@@ -15,3 +15,5 @@
 * [Server - @spidergears](https://github.com/joshsoftware/training/wiki/Server:-Did-you-make-a-request%3F)
 * [Security - @spidergears](https://github.com/joshsoftware/training/wiki/Security:-Guard-your-Application)
 * [Rack Middleware - @spidergears](https://github.com/joshsoftware/training/wiki/Rake-Middleware)
+* [Functions and Args - @spidergears](https://github.com/joshsoftware/training/wiki/Functions-and-Args)
+* [Regular Expressions - @spidergears](https://github.com/joshsoftware/training/wiki/Regular-Expressions)
