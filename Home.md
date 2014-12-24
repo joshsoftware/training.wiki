@@ -32,3 +32,4 @@
 * [Associations - @abhishekbose87](Associations)
 * [Validations - @abhishekbose87](Validations)
 * [Callbacks - @abhishekbose87](Callbacks)
+* [Controllers - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Controllers-Structure)
