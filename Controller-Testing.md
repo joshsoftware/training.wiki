@@ -1,0 +1,1 @@
+* Testing controllers with rspec using mocks and stubs
