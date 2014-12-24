@@ -1,1 +1,5 @@
-Subtopics yet to be added...
+- Customizing preferences
+- Adding projects
+- Searching
+- Search & Replace
+- Managing plugins
