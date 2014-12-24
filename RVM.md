@@ -1,3 +1,3 @@
 - [Installation](https://github.com/joshsoftware/training/wiki/Installation)
-- [Basic Commands](https://github.com/joshsoftware/training/wiki/Basics)
+- [Basic Commands](https://github.com/joshsoftware/training/wiki/Basic-Commands)
 - [Gemsets](https://github.com/joshsoftware/training/wiki/Gemsets)
