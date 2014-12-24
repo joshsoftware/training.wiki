@@ -26,3 +26,4 @@
 * [Array and Hashes - @adityahshedge](https://github.com/joshsoftware/training/wiki/Array-and-Hash)
 * [Exceptions - @adityahshedge](https://github.com/joshsoftware/training/wiki/Exceptions)
 * [Vim - @adityahshedge](https://github.com/joshsoftware/training/wiki/Vim)
+* [Querying - @adityahshedge](https://github.com/joshsoftware/training/wiki/Querying)
