@@ -5,7 +5,7 @@
 * [OOPS - @pratik14](https://github.com/joshsoftware/training/wiki/Object-Oriented-Concepts)
 * [Debugging - @pratik14](https://github.com/joshsoftware/training/wiki/Debugging)
 * [Blocks and Lambda - @pratik14](https://github.com/joshsoftware/training/wiki/Blocks-and-Lambda)
-* [RVM - @sahilbhatia](https://github.com/joshsoftware/training/wiki/RVM)
+* [RVM - @sahilbhatia](RVM)
 * [Sublime - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Sublime)
 * [Git, Github - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Git,-Github)
 * [Gems (intro) - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Gems-(intro))
