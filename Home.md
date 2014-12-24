@@ -3,6 +3,7 @@
 * Introduction - @gautamrege
 * [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
 * [OOPS - @pratik14](https://github.com/joshsoftware/training/wiki/Object-Oriented-Concepts)
+* [Debugging - @pratik14](https://github.com/joshsoftware/training/wiki/Debugging)
 * [Blocks and Lambda](https://github.com/joshsoftware/training/wiki/Blocks-and-Lambda)
 * [RVM - @sahilbhatia](https://github.com/joshsoftware/training/wiki/RVM)
 * [Sublime - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Sublime)
