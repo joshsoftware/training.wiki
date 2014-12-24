@@ -1,11 +1,11 @@
 - [About version control (What, Why)](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 - Installation
-- Introduce GitHub
+- [Introduce Github](http://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration)
 - [First time setup using GitHub](http://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 - Clone existing repo
 - Basic commands (status, diff, pull, add, commit, push, checkout, log)
 - Create new repo
 - Managing remote urls (adding, removing, alias)
-- Branching
+- [Branching](http://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 - More advanced commands (stash, reset, fork, merge, resolving conflicts)
 - [Further Reading](http://git-scm.com/doc)
