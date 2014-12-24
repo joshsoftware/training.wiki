@@ -25,3 +25,4 @@
 * [Ruby Syntax and Symbol - @seemajha](https://github.com/joshsoftware/training/wiki/Ruby-Symbols-and-Syntax)
 * [Array and Hashes - @adityahshedge](https://github.com/joshsoftware/training/wiki/Array-and-Hash)
 * [Exceptions - @adityahshedge](https://github.com/joshsoftware/training/wiki/Exceptions)
+* [Vim - @adityahshedge](https://github.com/joshsoftware/training/wiki/Vim)
