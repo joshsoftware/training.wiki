@@ -11,3 +11,4 @@
 * [JS, JQuery, Coffee - @sahilbhatia](https://github.com/joshsoftware/training/wiki/JS,-JQuery,-Coffee)
 * [Asset Pipelining - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Asset-Pipeline)
 * [Popular Gems - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Popular-Gems)
+* [Rake - @spidergears](https://github.com/joshsoftware/training/wiki/Rake:-Make-in-Ruby)
