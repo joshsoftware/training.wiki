@@ -17,3 +17,4 @@
 * [Rack Middleware - @spidergears](https://github.com/joshsoftware/training/wiki/Rake-Middleware)
 * [Functions and Args - @spidergears](https://github.com/joshsoftware/training/wiki/Functions-and-Args)
 * [Regular Expressions - @spidergears](https://github.com/joshsoftware/training/wiki/Regular-Expressions)
+* [Rspec/mini test - @seemajha](https://github.com/joshsoftware/training/wiki/Rspec-mini-test)
