@@ -23,3 +23,4 @@
 * [Rspec/mini test - @seemajha](https://github.com/joshsoftware/training/wiki/Rspec-mini-test)
 * [Routing - @seemajha](https://github.com/joshsoftware/training/wiki/Routing)
 * [Ruby Syntax and Symbol - @seemajha](https://github.com/joshsoftware/training/wiki/Ruby-Symbols-and-Syntax)
+* [Array and Hashes - @adityahshedge](https://github.com/joshsoftware/training/wiki/Array-and-Hash)
