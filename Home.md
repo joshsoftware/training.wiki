@@ -2,6 +2,7 @@
 
 * Introduction - @gautamrege
 * [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
+* [OOPS - @pratik14](https://github.com/joshsoftware/training/wiki/Object-Oriented-Concepts)
 * [RVM - @sahilbhatia](https://github.com/joshsoftware/training/wiki/RVM)
 * [Sublime - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Sublime)
 * [Git, Github - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Git,-Github)
