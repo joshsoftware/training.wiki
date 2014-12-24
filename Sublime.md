@@ -1,5 +1,5 @@
 - Customizing preferences
 - Adding projects
-- Searching (within file, across project, case, regex)
+- Searching (within file, across project, case, regex, etc)
 - Search & Replace
 - Managing plugins
