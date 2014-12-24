@@ -33,3 +33,6 @@
 * [Validations - @abhishekbose87](Validations)
 * [Callbacks - @abhishekbose87](Callbacks)
 * [Controllers - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Controllers-Structure)
+* [Session Management - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Session-Management)
+* [Filters - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Filters)
+* [Controller Testing - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Controller-Testing)
