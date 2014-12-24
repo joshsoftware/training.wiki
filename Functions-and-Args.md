@@ -3,12 +3,15 @@
   * Modular design
   * Redability of Solution
   * Reusabliabilty of Solution
+  * Logic Consolidation
 
 * Function Design
   * Naming Conventions
   * Arguments
   * Return Values
   * Default Return Value
+
+* Type checking args
 
 * Argument types in Ruby
   * Default Args
