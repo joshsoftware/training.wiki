@@ -13,3 +13,4 @@
 * [Popular Gems - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Popular-Gems)
 * [Rake - @spidergears](https://github.com/joshsoftware/training/wiki/Rake:-Make-in-Ruby)
 * [Server - @spidergears](https://github.com/joshsoftware/training/wiki/Server:-Did-you-make-a-request%3F)
+* [Security - @spidergears](https://github.com/joshsoftware/training/wiki/Security:-Guard-your-Application)
