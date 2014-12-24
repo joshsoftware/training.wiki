@@ -1,7 +1,7 @@
-- Installation
-- Default Editor
-- Customizing preferences
-- Adding projects
+- [Installation](https://launchpad.net/~webupd8team/+archive/ubuntu/sublime-text-3)
+- Set sublime as default editor
+- Customize preferences
+- Adding folders to project
 - Searching (within file, across project, case, regex, etc)
 - Search & Replace
-- Managing plugins
+- [Managing plugins](https://sublime.wbond.net/installation)
