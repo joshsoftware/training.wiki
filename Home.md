@@ -1,38 +1,60 @@
 # Contents
 
+## Core Ruby
+
 * [Introduction - @gautamrege](Introduction)
-* [Classes and Modules - @pratik14](https://github.com/joshsoftware/training/wiki/Classes-and-Modules)
-* [OOPS - @pratik14](https://github.com/joshsoftware/training/wiki/Object-Oriented-Concepts)
-* [Debugging - @pratik14](https://github.com/joshsoftware/training/wiki/Debugging)
-* [Blocks and Lambda - @pratik14](https://github.com/joshsoftware/training/wiki/Blocks-and-Lambda)
 * [RVM - @sahilbhatia](RVM)
-* [Sublime - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Sublime)
-* [Git, Github - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Git,-Github)
-* [Gems (intro) - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Gems-(intro))
-* [Bundler - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Bundler)
-* [CSS, SCSS - @sahilbhatia](https://github.com/joshsoftware/training/wiki/CSS,-SCSS)
-* [JS, JQuery, Coffee - @sahilbhatia](https://github.com/joshsoftware/training/wiki/JS,-JQuery,-Coffee)
-* [Asset Pipelining - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Asset-Pipeline)
-* [Popular Gems - @sahilbhatia](https://github.com/joshsoftware/training/wiki/Popular-Gems)
-* [Rake - @spidergears](https://github.com/joshsoftware/training/wiki/Rake:-Make-in-Ruby)
-* [Server - @spidergears](https://github.com/joshsoftware/training/wiki/Server:-Did-you-make-a-request%3F)
-* [Security - @spidergears](https://github.com/joshsoftware/training/wiki/Security:-Guard-your-Application)
-* [Rack Middleware - @spidergears](https://github.com/joshsoftware/training/wiki/Rake-Middleware)
-* [Functions and Args - @spidergears](https://github.com/joshsoftware/training/wiki/Functions-and-Args)
-* [Regular Expressions - @spidergears](https://github.com/joshsoftware/training/wiki/Regular-Expressions)
-* [Rspec/mini test - @seemajha](https://github.com/joshsoftware/training/wiki/Rspec-mini-test)
-* [Routing - @seemajha](https://github.com/joshsoftware/training/wiki/Routing)
-* [Ruby Syntax and Symbol - @seemajha](https://github.com/joshsoftware/training/wiki/Ruby-Symbols-and-Syntax)
+* [Ruby Syntax and Symbol - @seemajha](Ruby-Symbols-and-Syntax)
 * [Array and Hashes - @adityashedge](Array-and-Hash)
+* [Functions and Args - @spidergears](Functions-and-Args)
+* [Blocks and Lambda - @pratik14](Blocks-and-Lambda)
+* [OOPS - @pratik14](Object-Oriented-Concepts)
+* [Classes and Modules - @pratik14](Classes-and-Modules)
 * [Exceptions - @adityashedge](Exceptions)
+* [Rspec/mini test - @seemajha](Rspec-mini-test)
+
+## Associated Topics
+
+* [Git, Github - @sahilbhatia](Git,-Github)
+* [Gems (intro) - @sahilbhatia](Gems-(intro))
+* [Bundler - @sahilbhatia](Bundler)
+* [Debugging - @pratik14](Debugging)
+* [Sublime - @sahilbhatia](Sublime)
 * [Vim - @adityashedge](Vim)
-* [Querying - @adityashedge](Querying)
+* [Regular Expressions - @spidergears](Regular-Expressions)
+
+## Web Programming Basics
+
+* [MVC - @gautamrege](MVC)
+* [Server - @spidergears](Server:-Did-you-make-a-request%3F)
+* [Rake - @spidergears](Rake:-Make-in-Ruby)
+
+### Rails ActiveModel and AREL
+
 * [Migrations - @abhishekbose87](Migrations)
 * [ORM - @abhishekbose87](ORM)
-* [Associations - @abhishekbose87](Associations)
 * [Validations - @abhishekbose87](Validations)
+* [Associations - @abhishekbose87](Associations)
 * [Callbacks - @abhishekbose87](Callbacks)
-* [Controllers - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Controllers-Structure)
-* [Session Management - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Session-Management)
-* [Filters - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Filters)
-* [Controller Testing - @sivagollapalli](https://github.com/joshsoftware/training/wiki/Controller-Testing)
+* [Querying - @adityashedge](Querying)
+
+### Rails Controllers
+
+* [Routing - @seemajha](Routing)
+* [Controllers - @sivagollapalli](Controllers-Structure)
+* [Views and Helpers - @sivagollapalli](Views-and-helpers)
+* [Session Management - @sivagollapalli](Session-Management)
+* [Filters - @sivagollapalli](Filters)
+* [Controller Testing - @sivagollapalli](Controller-Testing)
+
+### Rails Assets
+
+* [Asset Pipelining - @sahilbhatia](Asset-Pipeline)
+* [CSS, SCSS - @sahilbhatia](CSS,-SCSS)
+* [JS, JQuery, Coffee - @sahilbhatia](JS,-JQuery,-Coffee)
+
+### Rails Peripherals 
+
+* [Popular Gems - @sahilbhatia](Popular-Gems)
+* [Security - @spidergears](Security:-Guard-your-Application)
+* [Rack Middleware - @spidergears](Rake-Middleware)
