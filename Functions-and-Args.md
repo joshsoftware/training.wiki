@@ -1,1 +1,25 @@
-Yet to add...
+* Programming Solutions:
+  * Length of Solution
+  * Modular design
+  * Redability of Solution
+  * Reusabliabilty of Solution
+
+* Function Design
+  * Naming Conventions
+  * Arguments
+  * Return Values
+  * Default Return Value
+
+* Argument types in Ruby
+  * Default Args
+  * Positional Args
+  * Mandatory Agrs
+  * Optional Args
+  * Keyword Args
+  * Kwargs
+  * Splat Args
+
+* Function Chaining
+  * How to
+  * Advantages
+  * Limit Chainig for readability
