@@ -1,4 +1,4 @@
-- [Intro](https://rvm.io/rvm/basics)
+- [Intro: What, Why](https://rvm.io/rvm/basics)
 - [Installation](https://github.com/joshsoftware/training/wiki/Installation)
 - [Basic Commands](https://github.com/joshsoftware/training/wiki/Basic-Commands)
 - [Gemsets](https://github.com/joshsoftware/training/wiki/Gemsets)
