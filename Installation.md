@@ -1,6 +1,7 @@
 - [Prerequisites for installation](https://rvm.io/rvm/prerequisites)
  - `for name in {bash,awk,sed,grep,ls,cp,tar,curl,gunzip,bunzip2,git,svn} ; do which $name ;  done`
- - `gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3` (Michal Papis public key - rvm >= 1.26.0)
+ - `gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3`  
+   (Michal Papis public key - rvm >= 1.26.0)
 
 - [Installation Steps](https://rvm.io/rvm/install)
  - `\curl -sSL https://get.rvm.io | bash -s stable`
