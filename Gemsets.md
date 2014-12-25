@@ -13,3 +13,6 @@
  - Copying (`rvm gemset copy default test_project`)
  - Deleting (`rvm gemset delete test_project`)
  - Ignoring (`rvm use 2.1.5@test_project --ignore-gemsets` or `echo "export rvm_ignore_gemsets_flag=1" >> ~/.rvmrc`)
+
+- `.ruby_version`
+- `.gemrc`
