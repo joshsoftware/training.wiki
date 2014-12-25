@@ -7,14 +7,6 @@
 - [Installation Steps](https://rvm.io/rvm/install)
  - `\curl -sSL https://get.rvm.io | bash -s stable`
 
- - Curl switches
-  - `s`: silent mode
-  - `S`: show error on failure
-  - `L`: location w/ redirection (max 50 by default)
-
- - Bash switch
-  - read from standard input
-
 - [Terminal Integration (login shell)](https://rvm.io/integration/gnome-terminal/)
  - `RVM is not a function` message
  - Open `gnome-terminal`
