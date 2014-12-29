@@ -1,7 +1,16 @@
 - [Installation](https://launchpad.net/~webupd8team/+archive/ubuntu/sublime-text-3)
 - Set sublime as default editor
-- Customize preferences
 - Adding folders to project
-- Searching (within file, across project, case, regex, etc)
-- Search & Replace
+- Searching
+ - within file
+ - across project
+ - case insensitive/regex
+ - Search & Replace
+- Keyboard Shortcuts
+ - multi-key bindings
+ - auto indent
+ - auto complete
+ - trim trailing spaces
+ - ignoring files/folders
+- Customize preferences
 - [Managing plugins](https://sublime.wbond.net/installation)
