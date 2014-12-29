@@ -5,7 +5,7 @@
  - within file
  - across project
  - case insensitive/regex
- - Search & Replace
+ - find & replace
 - Keyboard Shortcuts
  - multi-key bindings
  - auto indent
