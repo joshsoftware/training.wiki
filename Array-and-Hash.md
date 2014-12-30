@@ -3,6 +3,5 @@
 * [Hash](https://github.com/joshsoftware/training/wiki/Hash)
 
 ***
-Problem to solve with Arrays and Hashes
-
+Problem to solve with Arrays and Hashes and Methods
 to be added...
