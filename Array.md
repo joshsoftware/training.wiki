@@ -5,9 +5,9 @@
   * using positive index
   * using negative index
 * Array operations (+, -, *, <<, <=>, &)
-  * Iterating an Array
+* Iterating an Array
   * Using Loops
-* Using Iterator(each, each_with_index,  )
+  * Using Iterator(each, each_with_index,  )
 * Partial Array with range and slice
 * Modifying and Removing elements from an Array
   * 'push' and 'pop'
