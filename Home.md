@@ -35,8 +35,9 @@
 * [ORM - @abhishekbose87](ORM)
 * [Validations - @abhishekbose87](Validations)
 * [Associations - @abhishekbose87](Associations)
-* [Callbacks - @abhishekbose87](Callbacks)
+* [Callbacks - @adityashedge](Callbacks)
 * [Querying - @adityashedge](Querying)
+* [Testing Model - @seemajha]
 
 ### Rails Controllers
 
