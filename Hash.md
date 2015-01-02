@@ -5,7 +5,7 @@
   * Keys are unique in a hash. Values may not be.
   * Hash are mainly used to lookup values really fast (in O(1) time).
   * Hashes in Ruby are always ordered i.e. the order in which elements are entered is always maintained.
-* How to create a Hash and what type of elements can be added to Hash.(mention 'symbol')
+* How to create a Hash and what type of elements can be added to Hash.
   ```ruby
     # empty hash
     hash = {}
