@@ -1,6 +1,7 @@
 - [Installation](https://launchpad.net/~webupd8team/+archive/ubuntu/sublime-text-3)
 - Set sublime as default editor
 - Adding folders to project
+- Managing multiple projects
 - Searching
  - within file
  - across project
