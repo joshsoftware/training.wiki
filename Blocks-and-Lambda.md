@@ -27,23 +27,29 @@ Example 3:
 * associate with method invocations, almost as if they were parameters
 * chunks of code between braces or between do- end
 *  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
-def calculation(a, b, operation)
-  operation.call(a, b)
-end
+>> greet {puts 'Hello'} 
 
-puts calculation(5, 6, lambda { |a, b| a + b }) # addition
-puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction
-2. Yield
+>>def calculation(a, b, operation)  
+>>  operation.call(a, b)  
+>>end
+
+>> puts calculation(5, 6, lambda { |a, b| a + b }) # addition   
+>> puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction    
+
+
+2. Yield  
 Is a special key word in ruby. It is the implicit block that we pass to a method
 
 
 
-def calculation(a, b)
-  yield(a, b)
-end
+>> def calculation(a, b)  
+>> yield(a, b)  
+>> end
 
-puts calculation(5, 6) { |a, b| a + b } # addition
-puts calculation(5, 6) { |a, b| a - b } # subtraction
+>> puts calculation(5, 6) { |a, b| a + b } # addition  
+>> puts calculation(5, 6) { |a, b| a - b } # subtraction  
+
+
 3. Proc
 4. Lambda
 5. When to use proc and lambda
