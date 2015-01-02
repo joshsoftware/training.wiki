@@ -25,4 +25,4 @@
 * Function Chaining
   * How to
   * Advantages
-  * Limit Chainig for readability
+  * Limit Chaining for readability
