@@ -1,6 +1,6 @@
 * Object
 * Private, Protected, Public
-* Inheritance
+* Inheritance(Single and Multiple)
 * Polymorphism
 
 
