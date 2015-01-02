@@ -1,6 +1,6 @@
 - [About version control](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
  - What is version control?
- - Short history!
+ - Short history! (Need)
  - Local, Centralized, Distributed systems  
 
 - Intro to Git & it's features/advantages
