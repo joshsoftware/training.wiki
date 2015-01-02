@@ -38,6 +38,7 @@
     arr3[0] << "aditya" # => ["aditya"]
     p arr3 # => [["aditya"], [], [], [], []]
   ```
+
 * Accessing elements of an Array
   * using index
     ```ruby
@@ -63,6 +64,7 @@
       arr[0...2]             # => [1, 2]
       arr[3..-1]             # => [4, 5, 6]
     ```
+
 * Array operations (+, -, *, <<, <=>, &)
   ```ruby    
     # concatenation
@@ -90,6 +92,7 @@
     # intersection
     [1, 2, 3] & [1, 2, 3 ,4]   # => [1, 2, 3]
   ```
+
 * Iterating an Array
   * Using Loops
   * Using Iterator(each, each_with_index)
@@ -128,6 +131,7 @@
 
     puts value           # => 6
   ```
+
 * Modifying and Removing elements from an Array
   * 'push' and 'pop'
     ```ruby
@@ -151,6 +155,7 @@
 
       arr.drop(2)                            # => [3, 2, 1, 4, 2]
     ```
+
 * Sorting
   ```ruby
     arr = [7, 3, 2, 1, 4, 2]                 # => [7, 3, 2, 1, 4, 2] 
