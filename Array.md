@@ -39,32 +39,30 @@
     p arr3 # => [["aditya"], [], [], [], []]
   ```
 * Accessing elements of an Array
-  * using positive index
-  * using negative index
+  * using index
+    ```ruby
+      arr = [1, 2, 3, 4, 5, 6] # => [1, 2, 3, 4, 5, 6]
 
-  ```ruby
-    arr = [1, 2, 3, 4, 5, 6] # => [1, 2, 3, 4, 5, 6]
+      # positive index
+      arr[0]                 # => 1
+      arr[3]                 # => 4
 
-    # positive index
-    arr[0]                 # => 1
-    arr[3]                 # => 4
+      # negative index
+      arr[-1]                # => 6
+      arr[-2]                # => 5
+    ```
+  * partial array with range and slice
+    ```ruby
+      # slice or subarray
+      arr[0, 1]              # => [1]
+      arr[0, 2]              # => [1, 2]
+      arr[1, 2]              # => [2, 3]
 
-    # negative index
-    arr[-1]                # => 6
-    arr[-2]                # => 5
-  ```
-* Partial Array with range and slice
-  ```ruby
-    # slice or subarray
-    arr[0, 1]              # => [1]
-    arr[0, 2]              # => [1, 2]
-    arr[1, 2]              # => [2, 3]
-
-    # using range
-    arr[0..2]              # => [1, 2, 3] 
-    arr[0...2]             # => [1, 2]
-    arr[3..-1]             # => [4, 5, 6]
-  ```
+      # using range
+      arr[0..2]              # => [1, 2, 3] 
+      arr[0...2]             # => [1, 2]
+      arr[3..-1]             # => [4, 5, 6]
+    ```
 * Array operations (+, -, *, <<, <=>, &)
   ```ruby    
     # concatenation
@@ -109,6 +107,10 @@
 
     arr.each{ |element| puts element }
 
+    arr.each_with_index do |element, index| 
+      puts "#{index} : #{element}"
+    end
+
     # you can even go reverse
     arr.reverse_each{ |element| puts element }
 
@@ -150,4 +152,26 @@
       arr.drop(2)                            # => [3, 2, 1, 4, 2]
     ```
 * Sorting
+  ```ruby
+    arr = [7, 3, 2, 1, 4, 2]                 # => [7, 3, 2, 1, 4, 2] 
+
+    arr.sort                                 # => [1, 2, 2, 3, 4, 7]
+
+    arr.sort{ |ele1, ele2| ele1 <=> ele2 }   # => [1, 2, 2, 3, 4, 7]
+
+    arr.sort{ |ele1, ele2| ele2 <=> ele1 }   # => [7, 4, 3, 2, 2, 1] 
+
+    # works on any type as long as it returns -1, 0 or 1
+    ["one", "two", "ten", "eleven"].sort     # => ["eleven", "one", "ten", "two"]
+  ```
+
+* Useful methods
+  ```ruby
+    size/length, count, empty?, include?, collect/map, any?, all?, take, drop, join
+  ```
+
 * Generating Arrays from String
+  ```ruby
+    str = "Hi my name is Aditya"
+    str.split(" ")                         # => ["Hi", "my", "name", "is", "Aditya"]
+  ```
