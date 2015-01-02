@@ -22,7 +22,7 @@ Example 3:
   The code block
 
 
-1. Blocks - Each loop
+###  Blocks 
 * A Ruby block is a way of grouping statements, 
 * associate with method invocations, almost as if they were parameters
 * chunks of code between braces or between do- end
@@ -37,7 +37,7 @@ Example 3:
 >> puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction    
 
 
-2. Yield  
+### Yield  
 Is a special key word in ruby. It is the implicit block that we pass to a method
 
 
@@ -50,7 +50,7 @@ Is a special key word in ruby. It is the implicit block that we pass to a method
 >> puts calculation(5, 6) { |a, b| a - b } # subtraction  
 
 
-3. Proc
+### Proc
 Proc objects are blocks of code that have been bound to a set of local variables. Once bound, the code may be called in different contexts and still access those variables.
 
 def gen_times(factor)
@@ -65,10 +65,10 @@ times5.call(5)                #=> 25
 times3.call(times5.call(4))   #=> 60
 
 
-4. Lambda
+### Lambda
 addition = lambda {|a, b| a + b }
 
-5. When to use proc and lambda
+### When to use proc and lambda
 A lambda is a piece of code that you can store in a variable, and is an object. The simplest explanation for a block is that it is a piece of code that can't be stored in a variable and isn't an object. It is, as a consequence, significantly faster than a lambda, but not as versatile and also one of the rare instances where Ruby's "everything is an object" rule is broken.
 
 
