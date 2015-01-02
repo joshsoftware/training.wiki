@@ -23,7 +23,14 @@ Example 3:
 
 
 ###  Blocks 
-* A Ruby block is a way of grouping statements, 
+* A Ruby block is a way of grouping statements
+<pre>
+block_name{
+   statement1
+   statement2
+   ..........
+}
+</pre>
 * associate with method invocations, almost as if they were parameters
 * chunks of code between braces or between do- end
 *  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
