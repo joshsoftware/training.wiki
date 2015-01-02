@@ -51,7 +51,14 @@ Is a special key word in ruby. It is the implicit block that we pass to a method
 
 
 3. Proc
+Proc objects are blocks of code that have been bound to a set of local variables. Once bound, the code may be called in different contexts and still access those variables.
+
+
 4. Lambda
+addition = lambda {|a, b| a + b }
+
 5. When to use proc and lambda
+A lambda is a piece of code that you can store in a variable, and is an object. The simplest explanation for a block is that it is a piece of code that can't be stored in a variable and isn't an object. It is, as a consequence, significantly faster than a lambda, but not as versatile and also one of the rare instances where Ruby's "everything is an object" rule is broken.
+
 
 
