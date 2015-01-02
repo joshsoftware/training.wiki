@@ -55,7 +55,7 @@ Proc objects are blocks of code that have been bound to a set of local variables
 
 def gen_times(factor)
   return Proc.new {|n| n*factor }
-end
+end`
 
 times3 = gen_times(3)
 times5 = gen_times(5)
