@@ -23,17 +23,13 @@ Example 3:
 
 
 ###  Blocks 
-* A Ruby block is a way of grouping statements
-<pre>
-block_name{
-   statement1
-   statement2
-   ..........
-}
-</pre>
-* associate with method invocations, almost as if they were parameters
-* chunks of code between braces or between do- end
-*  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
+* It is a piece of code that can't be stored in a variable and isn't an object
+* It as either used to 
+  *  pass as an argument to method
+  *  associate with a variable
+  *  define anonymous methods
+* chunks of code between braces or between do-end
+
 <pre>
 greet {puts 'Hello'}    
 </pre>
@@ -45,7 +41,7 @@ end
  puts calculation(5, 6, lambda { |a, b| a + b }) # addition   
  puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction    
 </pre>
-
+*  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
 ### Yield  
 Is a special key word in ruby. It is the implicit block that we pass to a method
 
