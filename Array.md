@@ -95,8 +95,59 @@
 * Iterating an Array
   * Using Loops
   * Using Iterator(each, each_with_index)
+  ```ruby
+    arr = [1, 2, 3, 4, 5, 6]
+
+    # erase this from your memory.
+    for element in arr do
+      puts element
+    end
+
+    arr.each do |element| 
+      puts element
+    end
+
+    arr.each{ |element| puts element }
+
+    # you can even go reverse
+    arr.reverse_each{ |element| puts element }
+
+    # loops are evil
+
+    value = 0
+
+    arr.each{|value| puts value}
+
+    puts value           # => 0
+
+    for value in arr do
+      puts value
+    end
+
+    puts value           # => 6
+  ```
 * Modifying and Removing elements from an Array
   * 'push' and 'pop'
+    ```ruby
+      arr = [7, 3, 2, 1, 4, 2]               # => [7, 3, 2, 1, 4, 2]
+
+      arr[0] = 9                             # arr = [9, 3, 2, 1, 4, 2]
+
+      arr.push(1, 2, 3)                      # arr = [9, 3, 2, 1, 4, 2, 1, 2, 3]
+
+      arr.pop                                # arr = [9, 3, 2, 1, 4, 2, 1, 2]
+
+      arr.pop(2)                             # arr = [9, 3, 2, 1, 4, 2]
+
+      arr.insert(1, 55, 54)                  # arr = [9, 55, 54, 3, 2, 1, 4, 2]
+    ```
+
   * 'delete' and 'drop' (just to show the difference)
+    ```ruby
+      # notice the difference between the 2 methods below
+      arr.delete(54)                         # arr = [9, 55, 3, 2, 1, 4, 2]
+
+      arr.drop(2)                            # => [3, 2, 1, 4, 2]
+    ```
 * Sorting
 * Generating Arrays from String
