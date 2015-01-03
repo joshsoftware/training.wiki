@@ -48,7 +48,16 @@ A ruby method by default, returns the result of the last statement executed in t
 
 ###Type checking the arguments
 Methods must handle the input correctly, in case of an ambiguity it is advisable to return a error response.
-
+```ruby
+def meth_add(num1, num2)
+  return "Argument#1 is not a number." if !num1.is_a? Numeric
+  return "Argument#2 is not a number." if !num2.is_a? Numeric
+  num1 + num2
+end
+```
+`meth_add(1, 5) #=> 6`
+`meth_add("1", 2) #=> "Argument#1 is not a number."`
+`meth_add(1, "2") #=> "Argument#2 is not a number."`
 
 * Argument types in Ruby
   * Default Args
