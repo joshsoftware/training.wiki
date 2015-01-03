@@ -56,7 +56,9 @@ def meth_add(num1, num2)
 end
 ```
 `meth_add(1, 5) #=> 6`
+
 `meth_add("1", 2) #=> "Argument#1 is not a number."`
+
 `meth_add(1, "2") #=> "Argument#2 is not a number."`
 
 * Argument types in Ruby
