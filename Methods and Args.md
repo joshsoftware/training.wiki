@@ -9,7 +9,7 @@
 * `Peice by piece` Design your solutions in a step by step manner. Do not try to accomplish all ar once.
 * `Redability` Each piece of your solution should be single purpose and should convey the intended meaning clearly.
 * `Reusability` Someday in future you might apply an existing solution to newer problems.
-* `Comments` Comment your, cause you cannot remember everything for too long.
+* `Comments` Comment your code, cause you cannot remember everything for too long.
 
 ##Methods in Ruby
 Declaration Syntax
@@ -68,6 +68,7 @@ end
 ###Argument types in Ruby
 
   * Positional/Required Args
+  Arguments are accessed by position.
   ```ruby
   def pos_meth(arg1, arg2)
     "Received Call with args: #{method(__method__).parameters.map \
@@ -95,7 +96,8 @@ end
   `default_meth(1)`  
   `#=> Received Call with args: arg1 = 1, arg2 = 5`
 
-  * Optional Agrs
+  * Splat Args /Optional Agrs
+  All your arguments are available in a array
   ```ruby
   def optional_meth(*args)
     "Received Call with #{args.length} args: #{args.each{|a| a} }"
