@@ -1,10 +1,21 @@
-* Programming Solutions:
-  * Length of Solution
+###Sudoku
+
+* Rules and Logic
+* Approach
+* Steps involved
+  
+* Coding the Solutions:
+  * `Length of Solution` Depending on the problem the size can vary from a few lines to a few thousand lines of code.
   * Modular design
   * Redability of Solution
   * Reusabliabilty of Solution
   * Logic Consolidation
 
+* Functions in Ruby
+```ruby
+def func_name(arg1, arg2, agr3, ...)
+end
+```
 * Function Design
   * Naming Conventions
   * Arguments
