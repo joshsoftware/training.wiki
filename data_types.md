@@ -3,5 +3,5 @@
 * NilClass
 * String
 * Symbol
-* Array
-* Hash
+* Boolean
+* BigNum
