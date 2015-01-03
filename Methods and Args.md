@@ -35,11 +35,14 @@ Methods implement the logic.
 * lower case letters only
 * camel_case
 * name must convey the purpose
+
 ####Arguments
 Arguments of a method are specific input to a method. The method performs logical operations on the arguments to deliver the desired  result.
 Arguments are listed in the method signature at the time of definition.
+
 ####Return Values
 Methods perform logic operation on input and return the result. It is not necessary for a ruby method to return a value explicitly.
+
 ####Default Return Value
 A ruby method by default, returns the result of the last statement executed in the method body. 
 
