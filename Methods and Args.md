@@ -67,7 +67,7 @@ end
   * Positional/Required Args
   ```ruby
   def pos_meth(arg1, arg2)
-    "Recieved Call with args: #{method(__method__).parameters.map \
+    "Received Call with args: #{method(__method__).parameters.map \
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
@@ -75,20 +75,52 @@ end
   * Args with default values
   ```ruby
   def default_meth(arg1, arg2 = 5)
-    "Recieved Call with args: #{method(__method__).parameters.map \
+    "Received Call with args: #{method(__method__).parameters.map \
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
-  `default_meth(1, 2) #=> Recieved Call with args: arg1 = 1, arg2 = 2`
-  `default_meth(1) #=> Recieved Call with args: arg1 = 1, arg2 = 5`
+  `default_meth(1, 2) #=> Received Call with args: arg1 = 1, arg2 = 2`
+  `default_meth(1) #=> Received Call with args: arg1 = 1, arg2 = 5`
 
   * Optional Agrs
+  ```ruby
+  def optional_meth(*args)
+    "Received Call with #{args.length} args: #{args.each{|a| a} }"
+  end
+  ```
+  `optional_meth() #=>Received Call with 0 args: []`
+  `optional_meth(1, 2, 3) #=>Recieved Call with 3 args: [1, 2, 3]`
 
+  * Mandatory Keyword Args
+  ```ruby
+  def keyword_meth(arg1:, arg2:)
+    "Received Call with args: #{method(__method__).parameters.map \
+       {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
+  end
+  ```
+  `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56`
+  `keyword_meth(arg1: 5) #=>missing keyword: arg2`
 
-  * Keyword Args
-  * Mandatory Args
-  * Kwargs
-  * Splat Args
+  * Keyword args with default values
+  ```ruby
+  def keyword_meth(arg1: 4, arg2: 5)
+    "Received Call with args: #{method(__method__).parameters.map \
+       {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
+  end
+  ```
+  `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56`
+  `keyword_meth() #=>Received Call with args: arg1 = 4, arg2 = 5`
+    * Ye Dil Maange more...
+    ```ruby
+    def keyword_meth(arg1: 4, arg2: 5, **more)
+      "Received Call with args: #{method(__method__).parameters.map \
+         {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
+    end
+    ```
+    `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56, more = {}`
+    `keyword_meth() #=>Received Call with args: arg1 = 4, arg2 = 5, more = {}`
+    `keyword_meth(tim: "I am Tim", tom: "Me Tom") #=>Received Call with args: arg1 = 4, arg2 = 5, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
+    `keyword_meth(arg1: 23, arg2: 34, tim: "I am Tim", tom: "Me Tom") #=>Received Call with args: arg1 = 23, arg2 = 34, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
 
 * Function Chaining
   * How to
