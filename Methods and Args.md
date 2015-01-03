@@ -32,9 +32,10 @@ result = meth_add(5, 7)
 ###Method Design
 Methods implement the logic.
 ####Naming Conventions
-* lower case letters only
-* camel_case
+* must begin with a lower-case letters only
+* use camel_case
 * name must convey the purpose
+* suffix methods names with ! or ?
 
 ####Arguments
 Arguments of a method are specific input to a method. The method performs logical operations on the arguments to deliver the desired  result.
@@ -61,12 +62,31 @@ end
 
 `meth_add(1, "2") #=> "Argument#2 is not a number."`
 
-* Argument types in Ruby
-  * Default Args
-  * Positional Args
-  * Mandatory Agrs
-  * Optional Args
+###Argument types in Ruby
+
+  * Positional/Required Args
+  ```ruby
+  def pos_meth(arg1, arg2)
+    "Recieved Call with args: #{method(__method__).parameters.map \
+       {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
+  end
+  ```
+
+  * Args with default values
+  ```ruby
+  def default_meth(arg1, arg2 = 5)
+    "Recieved Call with args: #{method(__method__).parameters.map \
+       {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
+  end
+  ```
+  `default_meth(1, 2) #=> Recieved Call with args: arg1 = 1, arg2 = 2`
+  `default_meth(1) #=> Recieved Call with args: arg1 = 1, arg2 = 5`
+
+  * Optional Agrs
+
+
   * Keyword Args
+  * Mandatory Args
   * Kwargs
   * Splat Args
 
