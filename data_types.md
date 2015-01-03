@@ -1,7 +1,7 @@
 ## Basic Data Types
 * Fixnum
 * NilClass
-* String
+* [String](string)
 * Symbol
 * Boolean
 * BigNum
