@@ -56,11 +56,14 @@ def meth_add(num1, num2)
   num1 + num2
 end
 ```
+
 `meth_add(1, 5) #=> 6`
 
-`meth_add("1", 2) #=> "Argument#1 is not a number."`
+`meth_add("1", 2)`
+`#=> "Argument#1 is not a number."`
 
-`meth_add(1, "2") #=> "Argument#2 is not a number."`
+`meth_add(1, "2")`
+`#=> "Argument#2 is not a number."`
 
 ###Argument types in Ruby
 
@@ -71,6 +74,12 @@ end
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
+  
+  `pos_meth("hello", 12)`
+  `#=>Received Call with args: arg1 = hello, arg2 = 12`
+
+  `pos_meth(12, "hello")`
+  `#=>Received Call with args: arg1 = 12, arg2 = hello"`
 
   * Args with default values
   ```ruby
@@ -79,8 +88,12 @@ end
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
-  `default_meth(1, 2) #=> Received Call with args: arg1 = 1, arg2 = 2`
-  `default_meth(1) #=> Received Call with args: arg1 = 1, arg2 = 5`
+
+  `default_meth(1, 2)`
+  `#=> Received Call with args: arg1 = 1, arg2 = 2`
+
+  `default_meth(1)`  
+  `#=> Received Call with args: arg1 = 1, arg2 = 5`
 
   * Optional Agrs
   ```ruby
@@ -88,8 +101,13 @@ end
     "Received Call with #{args.length} args: #{args.each{|a| a} }"
   end
   ```
-  `optional_meth() #=>Received Call with 0 args: []`
-  `optional_meth(1, 2, 3) #=>Recieved Call with 3 args: [1, 2, 3]`
+
+  `optional_meth()`
+  `#=>Received Call with 0 args: []`
+
+
+  `optional_meth(1, 2, 3)`
+  `#=>Recieved Call with 3 args: [1, 2, 3]`
 
   * Mandatory Keyword Args
   ```ruby
@@ -98,8 +116,12 @@ end
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
-  `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56`
-  `keyword_meth(arg1: 5) #=>missing keyword: arg2`
+
+  `keyword_meth(arg1: 5, arg2: 56)`
+  `#=>Received Call with args: arg1 = 5, arg2 = 56`
+
+  `keyword_meth(arg1: 5)`
+  `#=>missing keyword: arg2`
 
   * Keyword args with default values
   ```ruby
@@ -108,22 +130,50 @@ end
        {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
   end
   ```
-  `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56`
-  `keyword_meth() #=>Received Call with args: arg1 = 4, arg2 = 5`
 
-    * Ye Dil Maange more...
+  `keyword_meth(arg1: 5, arg2: 56)`
+  `#=>Received Call with args: arg1 = 5, arg2 = 56`
+
+  `keyword_meth()`
+  `#=>Received Call with args: arg1 = 4, arg2 = 5`
+
+  * Ye Dil Maange more...
     ```ruby
     def keyword_meth(arg1: 4, arg2: 5, **more)
       "Received Call with args: #{method(__method__).parameters.map \
          {|arg|  "#{arg[1]} = #{eval arg[1].to_s}" }.join(', ')}"
     end
     ```
-    `keyword_meth(arg1: 5, arg2: 56) #=>Received Call with args: arg1 = 5, arg2 = 56, more = {}`
-    `keyword_meth() #=>Received Call with args: arg1 = 4, arg2 = 5, more = {}`
-    `keyword_meth(tim: "I am Tim", tom: "Me Tom") #=>Received Call with args: arg1 = 4, arg2 = 5, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
-    `keyword_meth(arg1: 23, arg2: 34, tim: "I am Tim", tom: "Me Tom") #=>Received Call with args: arg1 = 23, arg2 = 34, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
 
-* Function Chaining
+    `keyword_meth(arg1: 5, arg2: 56)`
+    `#=>Received Call with args: arg1 = 5, arg2 = 56, more = {}`
+
+    `keyword_meth()`
+    `#=>Received Call with args: arg1 = 4, arg2 = 5, more = {}`
+
+    `keyword_meth(tim: "I am Tim", tom: "Me Tom")`
+    `#=>Received Call with args: arg1 = 4, arg2 = 5, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
+
+    `keyword_meth(arg1: 23, arg2: 34, tim: "I am Tim", tom: "Me Tom")`
+    `#=>Received Call with args: arg1 = 23, arg2 = 34, more = {:tim=>\"I am Tim\", :tom=>\"Me Tom\"}`
+#TODO
+Mixing different method args together
+
+###Method Chaining
+Method chaining is a very handy technique for invoking multiple methods at once. Not only does it improve the readability of the code, but it also reduces the amount of code needed when interacting with a class or an instance of a class.
+`"HelloWorld".capitalize.swapcase`
+`#=>hELLOWORLD`
   * How to
-  * Advantages
-  * Limit Chaining for readability
+  ```
+  class Chain
+    def link1(value)
+      @link1 = value
+      self
+    end
+
+    def link2(value)
+      @link2 = value
+      self
+    end
+  end
+  ``` 
