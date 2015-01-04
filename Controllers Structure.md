@@ -9,16 +9,15 @@
   * Every controller composes with set of actions.
   * Each controller action is meant for single purpose i.e., save or update records. 
   * Rails Routing decides which action of which controller should invoke for a particular route.
-    <pre>
-       POST /surveys => SurveysController#create
+<pre>
+POST /surveys => SurveysController#create
    
-       # app/controllers/surveys_controller.rb
-
-       class SurveysController < ApplicationController
-         def create
+# app/controllers/surveys_controller.rb
+class SurveysController < ApplicationController 
+  def create
             @survey = Survey.new(params[:survey])
             
-            if @suvery.save 
+            if @survey.save 
                flash[:notice] = "Survey Successfully saved"
                redirect_to surveys_path
             else
