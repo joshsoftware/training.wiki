@@ -24,6 +24,6 @@ It is classifieds into different types, they are
 * Single level inheritance
 * Multi-level inheritance
 
-* Polymorphism
+### Polymorphism
 Polymorphism allows routines to use variables of different types at different times. An operator or function can be given different meanings or functions. Polymorphism refers to a single function or multi-functioning operator performing in different ways.
 Poly a Greek term ability to take more than one form. Overloading is one type of Polymorphism. It allows an object to have different meanings, depending on its context. When an exiting operator or function begins to operate on new data type, or class, it is understood to be overloaded.
