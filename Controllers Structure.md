@@ -11,13 +11,15 @@
   * Rails Routing decides which action of which controller should invoke for a particular route.
 <pre>
   POST /surveys => SurveysController#create
-   
+</pre>
+ 
+<pre>  
   app/controllers/surveys_controller.rb
-class SurveysController < ApplicationController 
-  def create
-    @survey = Survey.new(params[:survey])
+  class SurveysController < ApplicationController 
+    def create
+      @survey = Survey.new(params[:survey])
             
-    if @survey.save 
+      if @survey.save 
                flash[:notice] = "Survey Successfully saved"
                redirect_to surveys_path
             else
