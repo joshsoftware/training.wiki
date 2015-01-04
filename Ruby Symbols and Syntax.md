@@ -5,4 +5,3 @@
 * [Variables](Variable)
 * [Loops](loops)
 * [Operators](operators)
-* [String Interpolation](string_interpolation)
