@@ -1,18 +1,33 @@
 - What is a gemset?
 
 - Types of gemsets
- - default
- - global
- - custom
+    - default
+    - global
+    - custom
 
-- How do you use it?
- - Listing (`rvm gemset list` or `rvm gemset list all`)
- - Creating general gemset (`rvm gemset create test_project`)
- - Creating project specific gemset (open `vim .rvmrc` and type `rvm ruby_version@gemset`)
- - Using (`rvm gemset use test_project` or `rvm use 2.1.5@test_project`)
- - Copying (`rvm gemset copy default test_project`)
- - Deleting (`rvm gemset delete test_project`)
- - Ignoring (`rvm use 2.1.5@test_project --ignore-gemsets` or `echo "export rvm_ignore_gemsets_flag=1" >> ~/.rvmrc`)
+- Listing gemsets
+    - `rvm gemset list` or `rvm gemset list all`
 
-- `.ruby_version`
-- `.gemrc`
+- Creating a gemset
+    - `rvm gemset create [gemset name]`
+
+- Creating a project specific gemset
+    - In project's root directory, create a file called `touch .rvmrc`
+    - Type `echo "rvm [ruby version]@[gemset name]" > .rvmrc`
+
+- Using an existing gemset
+    - `rvm gemset use gemset name` or `rvm use 2.1.5@gemset name`
+
+- Copying a gemset
+    - `rvm gemset copy default gemset name`
+
+- Deleting a gemset
+    - `rvm gemset delete gemset name`
+
+- Ignoring a gemset
+    - `rvm use 2.1.5@gemset name --ignore-gemsets` or
+    - `echo "export rvm_ignore_gemsets_flag=1" >> ~/.rvmrc`
+
+- Special files
+    - `.ruby_version`
+    - `.gemrc`
