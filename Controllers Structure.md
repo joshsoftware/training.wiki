@@ -14,20 +14,21 @@
 </pre>
  
 <pre>  
-  app/controllers/surveys_controller.rb
+  # app/controllers/surveys_controller.rb
+ 
   class SurveysController < ApplicationController 
     def create
       @survey = Survey.new(params[:survey])
             
       if @survey.save 
-               flash[:notice] = "Survey Successfully saved"
-               redirect_to surveys_path
-            else
-               render 'new'
-            end
-         end
+         flash[:notice] = "Survey Successfully saved"
+         redirect_to surveys_path
+       else
+          render 'new'
        end
-    </pre>
+     end
+   end
+  </pre>
 
 * Application Controller
 * Strong parameters, Request handling and rendering responses with views(HTTP, XML, JSON)
