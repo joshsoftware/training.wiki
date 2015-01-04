@@ -3,7 +3,8 @@
   * Controls the flow in a rails application.
   * As a standard, naming convention of a controller is plural(not mandatory) i.e., Surveys, Questions etc..
   * To generate controller `rails g controller users`
-  
+  * Always every controller inherits from `ApplicationController` where as `ApplicationController` inherits from `ActionController::Base`
+    
 * Controller actions: 
   * Every controller composes with set of actions.
   * Each controller action is meant for single purpose i.e., save or update records. 
@@ -17,8 +18,8 @@
    
   class SurveysController # TODO: Needs to update
     def create
-      @survey = Survey.new(params[:survey]) # parameters that are sent from view can be invoked using   params
-       
+      @survey = Survey.new(params[:survey]) 
+
       if @survey.save 
          flash[:notice] = "Survey Successfully saved"
          redirect_to surveys_path
@@ -29,8 +30,11 @@
    end
   </pre>
 
-* Application Controller
-  * Always every controller inherits from `ApplicationController` where as `ApplicationController` inherits from `ActionController::Base`
-  * Common methods across controllers would be defined.
+
   
-* Strong parameters, Request handling and rendering responses with views(HTTP, XML, JSON)
+* Parameters
+  * parameters submit by the end-user while creating survey i.e., `survey: { name: '2011 census', type: 'census'}`
+  * Strong parameters:
+    * Using strong parameters we can whitelist a set of parameters.
+    * Only white listed parameters will be allowed for mass assignment
+    * `params.require(:survey).permit(:name, :type)`
