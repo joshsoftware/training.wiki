@@ -18,7 +18,7 @@
    
   class SurveysController # TODO: Needs to update
     def create
-      @survey = Survey.new(params[:survey]) 
+      @survey = Survey.new(survey_params) 
 
       if @survey.save 
          flash[:notice] = "Survey Successfully saved"
@@ -27,11 +27,15 @@
           render 'new'
        end
      end
+     
+     private
+     
+     def survey_params
+        params.require(:survey).permit(:name, :type)
+     end
    end
   </pre>
 
-
-  
 * Parameters
   * parameters submit by the end-user while creating survey i.e., `survey: { name: '2011 census', type: 'census'}`
   * Strong parameters:
