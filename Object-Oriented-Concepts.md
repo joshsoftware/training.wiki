@@ -16,6 +16,8 @@ The wrapping up of data and its functions into a single unit is called Encapsula
 When using Data Encapsulation, data is not accessed directly, it is only accessible through the functions present inside the class.
 Data Abstraction increases the power of programming language by creating user defined data types.
 * Private, Protected, Public
+
+
 ### Inheritance(Single and Multiple)
 Inheritance is the process of forming a new class from an existing class or base class. 
 The base class is also known as parent class or super class, the new class that is formed is called derived class. 
