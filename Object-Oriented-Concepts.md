@@ -21,11 +21,9 @@ Inheritance is the process of forming a new class from an existing class or base
 The base class is also known as parent class or super class, the new class that is formed is called derived class. 
 Derived class is also known as a child class or sub class. Inheritance helps in reducing the overall code size of the program, which is an important concept in object-oriented programming.
 It is classifieds into different types, they are
-*Single level inheritance
-*Multi-level inheritance
+* Single level inheritance
+* Multi-level inheritance
 
 * Polymorphism
-
-
 Polymorphism allows routines to use variables of different types at different times. An operator or function can be given different meanings or functions. Polymorphism refers to a single function or multi-functioning operator performing in different ways.
 Poly a Greek term ability to take more than one form. Overloading is one type of Polymorphism. It allows an object to have different meanings, depending on its context. When an exiting operator or function begins to operate on new data type, or class, it is understood to be overloaded.
