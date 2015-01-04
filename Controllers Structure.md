@@ -12,12 +12,12 @@
 <pre>
 POST /surveys => SurveysController#create
    
-# app/controllers/surveys_controller.rb
+app/controllers/surveys_controller.rb
 class SurveysController < ApplicationController 
   def create
-            @survey = Survey.new(params[:survey])
+    @survey = Survey.new(params[:survey])
             
-            if @survey.save 
+    if @survey.save 
                flash[:notice] = "Survey Successfully saved"
                redirect_to surveys_path
             else
