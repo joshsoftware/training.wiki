@@ -2,6 +2,6 @@
 * Fixnum
 * NilClass
 * [String](string)
-* Symbol
+* [Symbol](symbol)
 * Boolean
 * BigNum
