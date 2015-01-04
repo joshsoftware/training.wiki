@@ -3,6 +3,7 @@
   * instance variable
   * global variable
   * super method
+  * method missing
   
 * Instance of Class
   * def initialize
