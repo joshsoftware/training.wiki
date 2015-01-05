@@ -1,9 +1,9 @@
 ### Array
 1 What is an Array
   
-  **C definition:** "Array is a collection of similar elements stored in contiguous memory locations."
+  * **C definition:** "Array is a collection of similar elements stored in contiguous memory locations."
   
-  **Ruby definition:** is "Arrays are ordered, integer-indexed collections of any object."
+  * **Ruby definition:** is "Arrays are ordered, integer-indexed collections of any object."
 
 2 Major difference between a 'C' and 'Ruby' array:
   - Elements of Ruby array may or may not be similar i.e. they are all objects but can be objects of      different class
