@@ -76,6 +76,11 @@
     raise(StandardError, "Something went wrong...", ["abc", "xyz"]) # caller
   ```
 
+  When you raise an exception the following things happen
+    * Exception object is build and message and backtrace are set
+    * Set the global error object ($!)
+    * propagate the exception down the stack until it can re rescued
+
   * Notice the difference between `raise` with one parameter and `raise` with 2 or more parameters
   * `RuntimeError` is generic error class whose parent is `StandardError`
   * A rescue clause without an explicit `Exception` class will rescue all `StandardError` (and only those).
@@ -219,4 +224,30 @@
     #student3.set_marks("science", 70, 0) # total is zero
     #student3.set_marks("science", 120, 100) # marks > total
     student3.result
+  ```
+
+6 Throw and Catch
+  * `throw` transfers control to the end of the active catch block waiting for tag.
+  * `throw` raises `ArgumentError` if there is no catch block for the tag.
+  * The optional second parameter to `throw` supplies a return value for the catch block, which otherwise defaults to nil
+  * If `throw` is not called, the block terminates normally, and the value of catch is the value of the last expression evaluated in `catch`.
+
+  ```ruby
+    # example10
+    ["a", "b", "c"].each do |char|
+      [1, 2, 3].each do |num|
+        puts "#{char.upcase}-#{num}"
+        break if "#{char.upcase}-#{num}" == "B-2"
+      end
+    end
+
+    # example11
+    catch (:found) do
+      ["a", "b", "c"].each do |char|
+        [1, 2, 3].each do |num|
+          puts "#{char.upcase}-#{num}"
+          throw(:found) if "#{char.upcase}-#{num}" == "B-2"
+        end
+      end
+    end
   ```
