@@ -1,23 +1,44 @@
 ### Infinite Loop
-`loop do` <br> &nbsp;
-`p "Ruby is Awesome"`<br>
-`end`
+```ruby
+loop do
+  p "Ruby is Awesome"
+end
+```
 
 ### Finite Loop
-`3.times do`<br> &nbsp;
-`p "Ruby is awesome"`<br>
-`end`
+```ruby
+3.times do
+  p "Ruby is awesome"
+end
+```
 
 ### Conditional Loops
-`Unless (some condition)`<br> &nbsp;
-`p "I Love Ruby"`<br>
-`end`
+```ruby
+Unless (some condition)
+  p "I Love Ruby"
+end
+```
 
 ***
 
+```ruby
+if (some condition)
+  p "Ruby is Awesome"
+else
+  p "Ruby is still awesome"
+end
+```
 
-`if (some condition)`<br> &nbsp;
-`p "Ruby is Awesome"`<br>
-`else`<br> &nbsp;
-`p "Ruby is still awesome"`<br>
-`end`
+
+***
+
+```ruby
+case some_value
+  when something
+    p "Ruby is good"
+  when something_else
+    p "Ruby is the best"
+  else
+    p "I love ruby"
+end
+```
