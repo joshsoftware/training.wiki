@@ -18,8 +18,7 @@ When using Data Encapsulation, data is not accessed directly, it is only accessi
 ### Data abstraction
 Data Abstraction increases the power of programming language by creating user defined data types.
  
-Benefits of Data Abstraction:  
-  Data abstraction provides two important advantages:
+Data abstraction provides two important advantages:
    * Class internals are protected from inadvertent user-level errors, which might corrupt the state of the object.
    * The class implementation may evolve over time in response to changing requirements or bug reports without requiring change in user-level code.
 
