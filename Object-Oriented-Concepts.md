@@ -11,9 +11,11 @@
 * Thus a Class represents a set of individual objects. Characteristics of an object are represented in a class as Properties
 
 
-### Data abstraction & Encapsulation
+### Encapsulation
 The wrapping up of data and its functions into a single unit is called Encapsulation. 
 When using Data Encapsulation, data is not accessed directly, it is only accessible through the functions present inside the class.
+
+### Data abstraction
 Data Abstraction increases the power of programming language by creating user defined data types.
  
 Benefits of Data Abstraction:
