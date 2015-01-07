@@ -22,23 +22,17 @@ Example 2:
 
 Example 3: 
   ```ruby
-   arr.keep_if { |a| a < 4 }
+   arr.each { |a| puts a  }
   ```
-
-  The code block
-
-
 ###  Blocks 
   1. It is a piece of code that can't be stored in a variable and isn't an object  
   2. It as either used to    
    *        pass as an argument to method      
    *        associate with a variable    
    *        define anonymous methods      
-  3. Chunks of code between braces or between do-end  
+  3. Define: Chunks of code between braces or between do-end  
 
-<pre>
-greet {puts 'Hello'}    
-</pre>
+
 ```ruby
 def calculation(a, b, operation)  
   operation.call(a, b)  
