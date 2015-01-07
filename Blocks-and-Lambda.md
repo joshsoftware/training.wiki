@@ -42,6 +42,8 @@ end
  puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction    
 </pre>
 *  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
+
+
 ### Yield  
 Is a special key word in ruby. It is the implicit block that we pass to a method
 
