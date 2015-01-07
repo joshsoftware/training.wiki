@@ -30,10 +30,10 @@ Example 3:
 
 ###  Blocks 
   1 It is a piece of code that can't be stored in a variable and isn't an object  
-  2 It as either used to   
-    1  pass as an argument to method  
-    2  associate with a variable  
-    3  define anonymous methods  
+  2 It as either used to    
+      1  pass as an argument to method      
+      2  associate with a variable    
+      3  define anonymous methods    
   3 chunks of code between braces or between do-end  
 
 <pre>
