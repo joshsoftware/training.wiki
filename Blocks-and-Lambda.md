@@ -39,14 +39,14 @@ Example 3:
 <pre>
 greet {puts 'Hello'}    
 </pre>
-<pre>
+```ruby
 def calculation(a, b, operation)  
   operation.call(a, b)  
 end
 
  puts calculation(5, 6, lambda { |a, b| a + b }) # addition   
  puts calculation(5, 6, lambda { |a, b| a - b }) # subtraction    
-</pre>
+```
 *  The code in the block is not executed at the time it is encountered. Instead, Ruby remembers the context in which the block appears
 
 
@@ -54,18 +54,18 @@ end
 Is a special key word in ruby. It is the implicit block that we pass to a method
 
 
-<pre>
+```ruby
  def calculation(a, b)  
  yield(a, b)  
  end
 
  puts calculation(5, 6) { |a, b| a + b } # addition  
  puts calculation(5, 6) { |a, b| a - b } # subtraction  
-</pre>
+```
 
 ### Proc
 Proc objects are blocks of code that have been bound to a set of local variables. Once bound, the code may be called in different contexts and still access those variables.
-<pre>
+```
 def gen_times(factor)
   return Proc.new {|n| n*factor }
 end`
@@ -77,7 +77,7 @@ times3.call(12)               #=> 36
 times5.call(5)                #=> 25
 times3.call(times5.call(4))   #=> 60
 
-</pre>
+```
 ### Lambda
 addition = lambda {|a, b| a + b }
 
@@ -102,39 +102,39 @@ In contrast, you can pass multiple procs to methods.
 
 Before I get into the differences between procs and lambdas, it is important to mention that they are both Proc objects.
 
-<pre>
+```ruby
 proc = Proc.new { puts "Hello world" }
 lam = lambda { puts "Hello World" }
 
 proc.class # returns 'Proc'
 lam.class  # returns 'Proc'
-</pre>
+```
 
 
 1. Lambdas check the number of arguments, while procs do not
 
 
-<pre>
+```ruby
 lam = lambda { |x| puts x }    # creates a lambda that takes 1 argument
 lam.call(2)                    # prints out 2
 lam.call                       # ArgumentError: wrong number of arguments (0 for 1)
 lam.call(1,2,3)                # ArgumentError: wrong number of arguments (3 for 1)
-</pre>
+```
 
 
 In contrast, procs don’t care if they are passed the wrong number of arguments.
-<pre>
+```ruby
 proc = Proc.new { |x| puts x } # creates a proc that takes 1 argument
 proc.call(2)                   # prints out 2
 proc.call                      # returns nil
 proc.call(1,2,3)               # prints out 1 and forgets about the extra arguments
-</pre>
+```
 
 As shown above, procs don’t freak out and raise errors if they are passed the wrong number of arguments. If the proc requires an argument but no argument is passed then the proc returns nil. If too many arguments are passed than it ignores the extra arguments.
 
 2. Lambdas and procs treat the ‘return’ keyword differently
 ‘return’ inside of a lambda triggers the code right outside of the lambda code
-<pre>
+```ruby
 def lambda_test
   lam = lambda { return }
   lam.call
@@ -142,7 +142,7 @@ def lambda_test
 end
 
 lambda_test                 # calling lambda_test prints 'Hello World'
-</pre>
+```
 ‘return’ inside of a proc triggers the code outside of the method where the proc is being executed
 
 <pre>
