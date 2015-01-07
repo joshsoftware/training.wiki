@@ -33,7 +33,7 @@ result = meth_add(5, 7)
 Methods implement the logic.
 ####Naming Conventions
 * must begin with a lower-case letters only
-* use camel_case
+* use snake_case
 * name must convey the purpose
 * suffix methods names with ! or ?
 
