@@ -1,9 +1,11 @@
 In ruby everything is object. On which we can call methods.
 
 Lets try calling some methods   
-Example 1:    
-  >> arr = [1, 2, 3, 4, 5, 6]  
-  >> arr.reverse  
+Example 1:   
+```ruby 
+  arr = [1, 2, 3, 4, 5, 6]  
+  arr.reverse  
+```
 
 Lets break above method call:
   * The object receiving the method
@@ -11,13 +13,17 @@ Lets break above method call:
   * The method name
 
 Example 2:
-  >> arr.push(10)   
+  ```ruby 
+   arr.push(10)   
+  ```
 
   Here we are passing arguments. We are calling methods "push" on arr object and passing an argument "10"
 
 
 Example 3: 
-  >> arr.keep_if { |a| a < 4 }
+  ```ruby
+   arr.keep_if { |a| a < 4 }
+  ```
 
   The code block
 
