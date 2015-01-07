@@ -73,10 +73,10 @@ times3.call(times5.call(4))   #=> 60
 
 ```
 ### Lambda
-addition = lambda {|a, b| a + b }
 
-### When to use proc and lambda
-A lambda is a piece of code that you can store in a variable, and is an object. The simplest explanation for a block is that it is a piece of code that can't be stored in a variable and isn't an object. It is, as a consequence, significantly faster than a lambda, but not as versatile and also one of the rare instances where Ruby's "everything is an object" rule is broken.
+Lambdas are also objects, just like everything else! The last expression of a lambda is its return value, just like regular functions.
+
+`addition = lambda {|a, b| a + b }`
 
 ### Differences between Blocks and Procs
 
