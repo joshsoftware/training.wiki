@@ -34,7 +34,5 @@ It is classifieds into different types, they are
 * Multi-level inheritance
 
 ### Polymorphism
-The word polymorphism means having many forms. Typically, polymorphism occurs when there is a hierarchy of classes and they are related by inheritance.
-
-Polymorphism means that a call to a member function will cause a different function to be executed depending on the type of object that invokes the function.
-
+1. Polymorphism means that some code or operations or objects behave differently in different contexts. 
+2. The word polymorphism means having many forms. Typically, polymorphism occurs when there is a hierarchy of classes and they are related by inheritance.
