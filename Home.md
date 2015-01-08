@@ -31,13 +31,13 @@
 
 ### Rails ActiveModel and AREL
 
-* [Migrations - @abhishekbose87](Migrations)
 * [ORM - @abhishekbose87](ORM)
+* [Migrations - @abhishekbose87](Migrations)
 * [Validations - @abhishekbose87](Validations)
 * [Associations - @abhishekbose87](Associations)
 * [Callbacks - @adityashedge](Callbacks)
 * [Querying - @adityashedge](Querying)
-* [Testing Model - @seemajha]
+* [Testing Model - @seemajha](Testing Model)
 
 ### Rails Controllers
 
