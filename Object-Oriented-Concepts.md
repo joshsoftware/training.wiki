@@ -6,9 +6,9 @@
  * Each instance of an object can hold its own relevant data.
 
 ### Class
+* Class is a blueprint of an object that contains variables for storing data and functions to performing operations on these data. 
 * Classes are data types based on which objects are created. 
-* Objects with similar properties and methods are grouped together to form a Class. 
-* Thus a Class represents a set of individual objects. Characteristics of an object are represented in a class as Properties
+
 
 
 ### Encapsulation
