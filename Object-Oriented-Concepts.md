@@ -9,21 +9,22 @@
 * Class is a blueprint of an object that contains variables for storing data and functions to performing operations on these data. 
 * Classes are data types based on which objects are created. 
 
+Real World Example:    
+1. Abstract information (Necessary and Common Information) for the object "Mobile Phone" is make a call to any number and can send SMS."
 
 
 ### Encapsulation
-The wrapping up of data and its functions into a single unit is called Encapsulation. 
-When using Data Encapsulation, data is not accessed directly, it is only accessible through the functions present inside the class.
+1. The wrapping up of data and its functions into a single unit is called Encapsulation. 
+2. When using Data Encapsulation, data is not accessed directly, it is only accessible through the functions present inside the class.
+3. Encapsulation means hiding the internal details of an object, i.e. how an object does something.
+
+Real World Example:   
+1. Bag in which you keep you pen, books..etc
+2. Customer only learn how to use the Mobile Phone but not that how this Mobile Phone works.
 
 ### Data abstraction
-Data Abstraction increases the power of programming language by creating user defined data types.
- 
-Data abstraction provides two important advantages:
-   * Class internals are protected from inadvertent user-level errors, which might corrupt the state of the object.
-   * The class implementation may evolve over time in response to changing requirements or bug reports without requiring change in user-level code.
-
-### Private, Protected, Public
-
+1. Abstraction is "To represent the essential feature without representing the back ground details."  
+2. Abstraction lets you focus on what the object does instead of how it does it.
 
 ### Inheritance(Single and Multiple)
 Inheritance is the process of forming a new class from an existing class or base class. 
