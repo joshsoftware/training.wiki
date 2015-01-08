@@ -82,14 +82,14 @@ Lambdas are also objects, just like everything else! The last expression of a la
 
 1. A proc (notice the lowercase p) is an instance of the Proc class.
 
-`p = Proc.new { puts "Hello World" }`
+  `p = Proc.new { puts "Hello World" }`
 
-In contrast, a block is just part of the *syntax* of a method call. It doesn’t mean anything on a standalone basis and can only appear in argument lists.
+  In contrast, a block is just part of the *syntax* of a method call. It doesn’t mean anything on a standalone basis and can only appear in argument lists.
 
 
 2. At most one block can appear in an argument list  
 
-In contrast, you can pass multiple procs to methods.  
+  In contrast, you can pass multiple procs to methods.  
 
 
 ### Differences between Procs and Lambdas
@@ -135,12 +135,12 @@ lam.class  # returns 'Proc'
   ```
   ‘return’ inside of a proc triggers the code outside of the method where the proc is being executed
 
-<pre>
-def proc_test
-  proc = Proc.new { return }
-  proc.call
-  puts "Hello world"
-end
+  <pre>
+  def proc_test
+    proc = Proc.new { return }
+    proc.call
+    puts "Hello world"
+  end
 
-proc_test                 # calling proc_test prints nothing
-</pre>
+  proc_test                 # calling proc_test prints nothing
+  </pre>
