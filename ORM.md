@@ -39,8 +39,10 @@ Lets create a table first and add some data
 
 All you have to do is to subclass the ActiveRecord::Base class and you're good to go
 
-`class Blog < ActiveRecord::Base  
-end`
+```
+class Blog < ActiveRecord::Base  
+end
+```
 
 **CRUD: Reading and Writing Data**
 Active Record automatically creates methods to allow an application to read and manipulate data stored within its tables.
