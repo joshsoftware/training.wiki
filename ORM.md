@@ -26,8 +26,9 @@ Active Record gives us several mechanisms, the most important being the ability 
 
 **Creating Active Record Models**
 All you have to do is to subclass the ActiveRecord::Base class and you're good to go
-`class BlogAuthor < ActiveRecord::Base`
-`end`
+
+`class BlogAuthor < ActiveRecord::Base  
+end`
 
 **CRUD: Reading and Writing Data**
 Active Record automatically creates methods to allow an application to read and manipulate data stored within its tables.
