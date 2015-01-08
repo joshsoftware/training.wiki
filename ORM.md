@@ -18,7 +18,22 @@ Active Record gives us several mechanisms, the most important being the ability 
 * Perform database operations in an object-oriented fashion
 
 **Convention over Configuration**
-### Naming Conventions
+
+* Naming Conventions
+  * **Database Table** - Plural with underscores separating words (e.g. blog_authors).
+  * **Model Class** - Singular with the first letter of each word capitalized (e.g. BlogAuthor).
+  * **Foreign Key** - Follow the pattern singularized_table_name_id (e.g blog_author_id) 
+
+**Creating Active Record Models**
+All you have to do is to subclass the ActiveRecord::Base class and you're good to go
+`class BlogAuthor < ActiveRecord::Base`
+`end`
+
+**CRUD: Reading and Writing Data**
+Active Record automatically creates methods to allow an application to read and manipulate data stored within its tables.
+
+**Challenges**
+Overriding the Naming Conventions
 
 **Further reading**
-[http://edgeguides.rubyonrails.org/active_record_basics.html](http://edgeguides.rubyonrails.org/active_record_basics.html)
+<http://edgeguides.rubyonrails.org/active_record_basics.html>
