@@ -43,7 +43,7 @@ class ChangeProductsPrice < ActiveRecord::Migration
 end
 ```
 
-**Writing a migration**
+**Further examples**
 
 Type in 
 `rails generate migration AddPartNumberToProducts`
@@ -165,13 +165,37 @@ class CreateJoinTableCustomerProduct < ActiveRecord::Migration
 end
 ```
 
+**Model Generator**
+```
+$ bin/rails generate model Product name:string description:text
+```
+will create a migration that looks like this
+
+```
+class CreateProducts < ActiveRecord::Migration
+  def change
+    create_table :products do |t|
+      t.string :name
+      t.text :description
+ 
+      t.timestamps null: false
+    end
+  end
+end
+```
+
+**Writing a migration**
+
+
 **Running migrations**
+Rails provides a set of Rake tasks to run certain sets of migrations.
+
+The very first migration related Rake task you will use will probably be rake db:migrate. In its most basic form it just runs the change or up method for all the migrations that have not yet been run. If there are no such migrations, it exits. It will run these migrations in order based on the date of the migration.
 
 **Changing existing migrations**
+Occasionally you will make a mistake when writing a migration. If you have already run the migration then you cannot just edit the migration and run the migration again: Rails thinks it has already run the migration and so will do nothing when you run rake db:migrate. You must rollback the migration (for example with rake db:rollback), edit your migration and then run rake db:migrate to run the corrected version.
 
-**Schema Dumping and You**
-
-**Active Record and Referential Integrity**
+In general, editing existing migrations is not a good idea. You will be creating extra work for yourself and your co-workers and cause major headaches if the existing version of the migration has already been run on production machines. Instead, you should write a new migration that performs the changes you require. Editing a freshly generated migration that has not yet been committed to source control (or, more generally, which has not been propagated beyond your development machine) is relatively harmless.
 
 **Further Reading**
 <http://edgeguides.rubyonrails.org/active_record_migrations.html>
