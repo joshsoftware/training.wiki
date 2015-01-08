@@ -1,13 +1,177 @@
-## Migration Overview
+So now we know how to create a table in SQLlite, and access it from the rails console. We can even add, edit, delete rows from tables using the console. But what if the client comes in and says that he wants to move the database to MySQL or maybe Postgres. What then ??
 
-## Creating a migration
+Migrations to the rescue !! 
 
-## Writing a migration
+**Migration Overview**
+Migrations are a convenient way to alter your database schema over time in a consistent and easy way. They use a Ruby DSL so that you don't have to write SQL by hand, allowing your schema and changes to be database independent.
 
-## Running migrations
+**Creating a migration**
+Here's an example of a migration:
 
-## Changing existing migrations
+```
+class CreateProducts < ActiveRecord::Migration  
+  def change  
+    create_table :products do |t|  
+      t.string :name  
+      t.text :description  
+ 
+      t.timestamps null: false  
+    end  
+  end  
+end
+```
+This migration adds a table called products with a string column called name and a text column called description. A primary key column called id will also be added implicitly, as it's the default primary key for all Active Record models. The timestamps macro adds two columns, created_at and updated_at. These special columns are automatically managed by Active Record if they exist.
 
-## Schema Dumping and You
+**Reversing migrations**
+Note that we define the change that we want to happen moving forward in time. Before this migration is run, there will be no table. After, the table will exist. Active Record knows how to reverse this migration as well: if we roll this migration back, it will remove the table.
 
-## Active Record and Referential Integrity
+On databases that support transactions with statements that change the schema, migrations are wrapped in a transaction. If the database does not support this then when a migration fails the parts of it that succeeded will not be rolled back. You will have to rollback the changes that were made by hand.
+
+```
+class ChangeProductsPrice < ActiveRecord::Migration
+  def up
+    change_table :products do |t|
+      t.change :price, :string
+    end
+  end
+ 
+  def down
+    change_table :products do |t|
+      t.change :price, :integer
+    end
+  end
+end
+```
+
+**Writing a migration**
+
+Type in 
+`rails generate migration AddPartNumberToProducts`
+This will create an empty but appropriately named migration:
+```
+class AddPartNumberToProducts < ActiveRecord::Migration
+  def change
+  end
+end
+```
+
+If the migration name is of the form "AddXXXToYYY" or "RemoveXXXFromYYY" and is followed by a list of column names and types then a migration containing the appropriate add_column and remove_column statements will be created.
+
+`$ bin/rails generate migration AddPartNumberToProducts part_number:string`
+will generate
+
+```
+class AddPartNumberToProducts < ActiveRecord::Migration
+  def change
+    add_column :products, :part_number, :string
+  end
+end
+```
+
+If you'd like to add an index on the new column, you can do that as well:
+
+```
+$ bin/rails generate migration AddPartNumberToProducts part_number:string:index
+```
+will generate
+
+```
+class AddPartNumberToProducts < ActiveRecord::Migration
+  def change
+    add_column :products, :part_number, :string
+    add_index :products, :part_number
+  end
+end
+```
+Similarly, you can generate a migration to remove a column from the command line:
+
+```
+$ bin/rails generate migration RemovePartNumberFromProducts part_number:string
+```
+generates
+
+```
+class RemovePartNumberFromProducts < ActiveRecord::Migration
+  def change
+    remove_column :products, :part_number, :string
+  end
+end
+```
+You are not limited to one magically generated column. For example:
+
+```
+$ bin/rails generate migration AddDetailsToProducts part_number:string price:decimal
+```
+generates
+
+```
+class AddDetailsToProducts < ActiveRecord::Migration
+  def change
+    add_column :products, :part_number, :string
+    add_column :products, :price, :decimal
+  end
+end
+```
+If the migration name is of the form "CreateXXX" and is followed by a list of column names and types then a migration creating the table XXX with the columns listed will be generated. For example:
+
+```
+$ bin/rails generate migration CreateProducts name:string part_number:string
+```
+generates
+
+```
+class CreateProducts < ActiveRecord::Migration
+  def change
+    create_table :products do |t|
+      t.string :name
+      t.string :part_number
+    end
+  end
+end
+```
+As always, what has been generated for you is just a starting point. You can add or remove from it as you see fit by editing the db/migrate/YYYYMMDDHHMMSS_add_details_to_products.rb file.
+
+Also, the generator accepts column type as references(also available as belongs_to). For instance:
+
+```
+$ bin/rails generate migration AddUserRefToProducts user:references
+```
+generates
+
+```
+class AddUserRefToProducts < ActiveRecord::Migration
+  def change
+    add_reference :products, :user, index: true
+  end
+end
+```
+This migration will create a user_id column and appropriate index.
+
+There is also a generator which will produce join tables if JoinTable is part of the name:
+
+```
+$ bin/rails g migration CreateJoinTableCustomerProduct customer product
+```
+will produce the following migration:
+
+```
+class CreateJoinTableCustomerProduct < ActiveRecord::Migration
+  def change
+    create_join_table :customers, :products do |t|
+      # t.index [:customer_id, :product_id]
+      # t.index [:product_id, :customer_id]
+    end
+  end
+end
+```
+
+**Running migrations**
+
+**Changing existing migrations**
+
+**Schema Dumping and You**
+
+**Active Record and Referential Integrity**
+
+**Further Reading**
+<http://edgeguides.rubyonrails.org/active_record_migrations.html>
