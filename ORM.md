@@ -25,9 +25,21 @@ Active Record gives us several mechanisms, the most important being the ability 
   * **Foreign Key** - Follow the pattern singularized_table_name_id (e.g blog_author_id) 
 
 **Creating Active Record Models**
+Lets create a table first and add some data
+
+`$ sqlite3 db/development.sqlite3`
+
+ `sqlite> create table blogs(heading, content);`
+
+ `sqlite> insert into blogs values('first article', 'lorem ipsum');`
+
+ `sqlite> insert into blogs values('second article', 'lorem ipsum lorem ipsum');`
+
+ `sqlite> select * from blogs;`
+
 All you have to do is to subclass the ActiveRecord::Base class and you're good to go
 
-`class BlogAuthor < ActiveRecord::Base  
+`class Blog < ActiveRecord::Base  
 end`
 
 **CRUD: Reading and Writing Data**
