@@ -1,1 +1,17 @@
-content to be added..
+## What
+* Executing program in order to find bugs
+
+## When
+* Before writing code?
+* After writing code?
+
+## Why
+* To avoid breakpoints
+
+## How
+* Manual
+* Automated
+  * Minitest
+  * [Rspec](rspec)
+
+
