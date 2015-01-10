@@ -1,0 +1,24 @@
+## Introduction
+**Describe** **Expected** output in simple words in general or for a particular **Context**
+
+## Installation
+" **gem install rspec** "
+
+## Directory Structure 
+
+## Basics
+* Describe : For Object
+* Context  : For State
+* It : **Describes object/context**
+  * Executable cases
+  * Pending cases
+
+## Matchers
+* eq
+* include
+* errors_on
+* be (>, >=, <, <=, between, instance_of, kind_of)
+* match
+* start_with
+* end_with
+
