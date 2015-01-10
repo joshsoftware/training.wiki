@@ -22,3 +22,12 @@
 * start_with
 * end_with
 
+## Before vs Let
+* **Before** : creates instance variable
+  * before(:each)
+  * before(:all)
+* **Let** : creates lazily loaded local variable
+  * let()
+  * let!()
+
+## Let vs Let!
