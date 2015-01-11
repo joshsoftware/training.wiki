@@ -186,6 +186,57 @@ end
 
 **Writing a migration**
 
+**Creating a Table**
+```
+create_table :products do |t|
+  t.string :name
+end
+```
+which creates a products table with a column called name (and as discussed below, an implicit id column).
+
+**Creating Join table**
+`create_join_table :products, :categories`
+which creates a categories_products table with two columns called category_id and product_id.
+
+`create_join_table :products, :categories, table_name: :categorization`
+will create a categorization table.
+
+**Changing Tables**
+```
+change_table :products do |t|
+  t.remove :description, :name
+  t.string :part_number
+  t.index :part_number
+  t.rename :upccode, :upc_code
+end
+```
+removes the description and name columns, creates a part_number string column and adds an index on it. Finally it renames the upccode column.
+
+**Changing Columns**
+`change_column :products, :part_number, :text`
+```
+change_column_null :products, :name, false
+change_column_default :products, :approved, false
+```
+
+**Column Modifiers**
+Column modifiers can be applied when creating or changing a column:
+* limit Sets the maximum size of the string/text/binary/integer fields.
+* precision Defines the precision for the decimal fields, representing the total number of digits in the number.
+* scale Defines the scale for the decimal fields, representing the number of digits after the decimal point.
+* polymorphic Adds a type column for belongs_to associations.
+* null Allows or disallows NULL values in the column.
+* default Allows to set a default value on the column. Note that if you are using a dynamic value (such as a date), the default will only be calculated the first time (i.e. on the date the migration is applied).
+* index Adds an index for the column.
+* required Adds required: true for belongs_to associations and null: false to the column in the migration.
+
+**Foreign Keys**
+`add_foreign_key :articles, :authors`
+This adds a new foreign key to the author_id column of the articles table. The key references the id column of the authors table.
+
+**When Helpers aren't Enough**
+`Product.connection.execute('UPDATE `products` SET `price`=`free` WHERE 1')`
+
 
 **Running migrations**
 Rails provides a set of Rake tasks to run certain sets of migrations.
