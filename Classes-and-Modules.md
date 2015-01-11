@@ -43,13 +43,16 @@ Ruby provides four types of variables:
 
 ### method missing
 
+### Access Control
+Ruby gives us three levels of protection
+* Public methods can be called by anyone—there is no access control. Methods are public by default (except for initialize, which is always private).
+* Protected methods can be invoked only by objects of the defining class and its subclasses. Access is kept within the family.
+* Private methods cannot be called with an explicit receiver. Because you cannot specify an object when using them, private methods can be called only in the defining class and by direct descendents within that same object.
+
 ### Module
  * A Module is a collection of methods and constants
  * Modules give you two major benefits.
    * Modules provide a namespace and prevent name clashes.
    * Modules implement the mixin facility.
  * require Statement: used to load ruby modules
- * include statement
-
-### Multiple Inheritance in ruby
-### Extend/Include
+ * extend/include statement
