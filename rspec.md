@@ -9,6 +9,7 @@
 ## Basics
 * Describe : For Object
 * Context  : For State
+* Subject  : Specifies Object
 * It : **Describes object/context**
   * Executable cases
   * Pending cases
