@@ -61,3 +61,6 @@ example: Update the questions_count field in survey when question is added to it
   ```ruby
     after_destroy :update_survey_questions_count, if: Proc.new { |q| q.survey_id }
   ```
+
+### Callback Classes
+http://guides.rubyonrails.org/active_record_callbacks.html#callback-classes
