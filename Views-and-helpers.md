@@ -20,3 +20,8 @@
 
     * Customer Helpers
       * All custom helpers will be place under `app/helpers`
+
+# Layouts
+  * What are layouts?
+  * How to layout structure works?
+  * How to set layout for a particular request?
