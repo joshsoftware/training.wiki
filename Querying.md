@@ -39,8 +39,6 @@
   * exists?
 ### Calculations
 ### N+1 problem and includes
-http://guides.rubyonrails.org/active_record_querying.html
-
 ### Scopes
 Scoping allows you to specify commonly-used queries which can be referenced as method calls on the association objects or models.
 * using lambda
@@ -49,3 +47,5 @@ Scoping allows you to specify commonly-used queries which can be referenced as m
 ### Dynamic Finders
 * find_or_create_by
 * find_or_initialize_by
+
+http://guides.rubyonrails.org/active_record_querying.html
