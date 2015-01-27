@@ -6,5 +6,6 @@
 *  Routing concerns
 *  Member/Collection
 *  Naming Routes
+*  Dynamic and Static segments
 *  Specify Controller to use
 
