@@ -11,7 +11,7 @@
 * [OOPS - @pratik14](Object-Oriented-Concepts)
 * [Classes and Modules - @pratik14](Classes-and-Modules)
 * [Exceptions - @adityashedge](Exceptions)
-* [Rspec/mini test - @seemajha](Rspec-mini-test)
+* [Rspec/ Minitest - @anilmaurya](Rspec/Minitest)
 
 ## Associated Topics
 
