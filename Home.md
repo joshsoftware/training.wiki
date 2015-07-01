@@ -50,9 +50,9 @@
 
 ### Rails Assets
 
-* [Asset Pipelining - @sahilbhatia](Asset-Pipeline)
-* [CSS, SCSS - @sahilbhatia](CSS,-SCSS)
-* [JS, JQuery, Coffee - @sahilbhatia](JS,-JQuery,-Coffee)
+* [Asset Pipelining - @rishijain](Asset-Pipeline)
+* [CSS, SCSS - @rishijain](CSS,-SCSS)
+* [JS, JQuery, Coffee - @rishijain](JS,-JQuery,-Coffee)
 
 ### Rails Peripherals 
 
