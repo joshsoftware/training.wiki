@@ -2,11 +2,11 @@
 
 ## Core Ruby
 
-* [Introduction - @gautamrege](Introduction)
+* [Introduction - @sahilbhatia](Introduction)
 * [RVM - @sahilbhatia](RVM)
-* [Ruby Syntax and Symbol - @seemajha](Ruby-Symbols-and-Syntax)
+* [Ruby Syntax and Symbol - @sahilbhatia](Ruby-Symbols-and-Syntax)
 * [Array and Hashes - @adityashedge](Array-and-Hash)
-* [Methods and Args - @spidergears](Methods-and-Args)
+* [Methods and Args - @shifakhan](Methods-and-Args)
 * [Blocks and Lambda - @pratik14](Blocks-and-Lambda)
 * [OOPS - @pratik14](Object-Oriented-Concepts)
 * [Classes and Modules - @pratik14](Classes-and-Modules)
@@ -15,38 +15,38 @@
 
 ## Associated Topics
 
-* [Git, Github - @sahilbhatia](Git,-Github)
-* [Gems (intro) - @sahilbhatia](Gems-(intro))
+* [Git, Github - @Lakshmi-Sharma](Git,-Github)
+* [Gems (intro) - @Lakshmi-Sharma](Gems-(intro))
 * [Bundler - @sahilbhatia](Bundler)
-* [Debugging - @pratik14](Debugging)
+* [Debugging - ](Debugging)
 * [Sublime - @sahilbhatia](Sublime)
 * [Vim - @adityashedge](Vim)
-* [Regular Expressions - @spidergears](Regular-Expressions)
+* [Regular Expressions - @sahilbhatia](Regular-Expressions)
 
 ## Web Programming Basics
 
-* [MVC - @gautamrege](MVC)
-* [Server - @spidergears](Server:-Did-you-make-a-request%3F)
-* [Rake - @spidergears](Rake:-Make-in-Ruby)
+* [MVC - ](MVC)
+* [Server - ](Server:-Did-you-make-a-request%3F)
+* [Rake - ](Rake:-Make-in-Ruby)
 
 ### Rails ActiveModel and AREL
 
-* [ORM - @abhishekbose87](ORM)
-* [Migrations - @abhishekbose87](Migrations)
-* [Validations - @abhishekbose87](Validations)
-* [Associations - @abhishekbose87](Associations)
+* [ORM - @Shwetakale](ORM)
+* [Migrations - @Shwetakale](Migrations)
+* [Validations - @Shwetakale](Validations)
+* [Associations - @Shwetakale](Associations)
 * [Callbacks - @adityashedge](Callbacks)
 * [Querying - @adityashedge](Querying)
-* [Testing Model - @seemajha](Testing Model)
+* [Testing Model - @anilmaurya](Testing Model)
 
 ### Rails Controllers
 
-* [Routing - @seemajha](Routing)
-* [Controllers - @sivagollapalli](Controllers-Structure)
-* [Views and Helpers - @sivagollapalli](Views-and-helpers)
-* [Session Management - @sivagollapalli](Session-Management)
-* [Filters - @sivagollapalli](Filters)
-* [Controller Testing - @sivagollapalli](Controller-Testing)
+* [Routing - @swapnilchincholkar](Routing)
+* [Controllers - @swapnilchincholkar](Controllers-Structure)
+* [Views and Helpers - @swapnilchincholkar](Views-and-helpers)
+* [Session Management - @swapnilchincholkar](Session-Management)
+* [Filters - @swapnilchincholkar](Filters)
+* [Controller Testing - @anilmaurya](Controller-Testing)
 
 ### Rails Assets
 
@@ -56,6 +56,6 @@
 
 ### Rails Peripherals 
 
-* [Popular Gems - @sahilbhatia](Popular-Gems)
-* [Security - @spidergears](Security:-Guard-your-Application)
-* [Rack Middleware - @spidergears](Rake-Middleware)
+* [Popular Gems - ](Popular-Gems)
+* [Security - ](Security:-Guard-your-Application)
+* [Rack Middleware - ](Rake-Middleware)
