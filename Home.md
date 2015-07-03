@@ -8,8 +8,8 @@
 * [Array and Hashes - @adityashedge](Array-and-Hash)
 * [Methods and Args - @shifakhan](Methods-and-Args)
 * [Blocks and Lambda - @pratik14](Blocks-and-Lambda)
-* [OOPS - @pratik14](Object-Oriented-Concepts)
-* [Classes and Modules - @pratik14](Classes-and-Modules)
+* [OOPS - @atulonruby](Object-Oriented-Concepts)
+* [Classes and Modules - @atulonruby](Classes-and-Modules)
 * [Exceptions - @adityashedge](Exceptions)
 * [Rspec/ Minitest - @anilmaurya](Rspec/Minitest)
 
