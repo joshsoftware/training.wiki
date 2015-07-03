@@ -20,7 +20,7 @@
 * [Bundler - @sahilbhatia](Bundler)
 * [Debugging - ](Debugging)
 * [Sublime - @sahilbhatia](Sublime)
-* [Vim - @adityashedge](Vim)
+* [Vim - @sahilbhatia](Vim)
 * [Regular Expressions - @sahilbhatia](Regular-Expressions)
 
 ## Web Programming Basics
