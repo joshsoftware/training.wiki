@@ -37,7 +37,7 @@
 * [Associations - @Shwetakale](Associations)
 * [Callbacks - @adityashedge](Callbacks)
 * [Querying - @adityashedge](Querying)
-* [Testing Model - @anilmaurya](Testing Model)
+* [Testing Model - @Shwetakale](Testing Model)
 
 ### Rails Controllers
 
@@ -46,7 +46,7 @@
 * [Views and Helpers - @swapnilchincholkar](Views-and-helpers)
 * [Session Management - @swapnilchincholkar](Session-Management)
 * [Filters - @swapnilchincholkar](Filters)
-* [Controller Testing - @anilmaurya](Controller-Testing)
+* [Controller Testing - @swapnilchincholkar](Controller-Testing)
 
 ### Rails Assets
 
