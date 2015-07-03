@@ -25,9 +25,9 @@
 
 ## Web Programming Basics
 
-* [MVC - ](MVC)
-* [Server - ](Server:-Did-you-make-a-request%3F)
-* [Rake - ](Rake:-Make-in-Ruby)
+* [MVC - @spatil](MVC)
+* [Server - @spatil](Server:-Did-you-make-a-request%3F)
+* [Rake - @spatil](Rake:-Make-in-Ruby)
 
 ### Rails ActiveModel and AREL
 
