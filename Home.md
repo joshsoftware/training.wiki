@@ -6,7 +6,7 @@
 * [RVM - @sahilbhatia](RVM)
 * [Ruby Syntax and Symbol - @sahilbhatia](Ruby-Symbols-and-Syntax)
 * [Array and Hashes - @adityashedge](Array-and-Hash)
-* [Methods and Args - @shifakhan](Methods-and-Args)
+* [Methods and Args - @spidergears](Methods-and-Args)
 * [Blocks and Lambda - @pratik14](Blocks-and-Lambda)
 * [OOPS - @atulonruby](Object-Oriented-Concepts)
 * [Classes and Modules - @atulonruby](Classes-and-Modules)
