@@ -1,3 +1,4 @@
+<!-- 
 ##Sudoku
 
 * Rules and Logic
@@ -10,6 +11,8 @@
 * `Redability` Each piece of your solution should be single purpose and should convey the intended meaning clearly.
 * `Reusability` Someday in future you might apply an existing solution to newer problems.
 * `Comments` Comment your code, cause you cannot remember everything for too long.
+-->
+> "good coders code, great reuse" - Peteris Krumins, catonmat.net
 
 ##Methods in Ruby
 Declaration Syntax
@@ -20,7 +23,7 @@ end
 Calling method
 `method_name`
 
-Lets write some real method
+Lets write some real methods
 ```ruby
 def meth_add(num1, num2)
   num1 + num2
@@ -33,9 +36,13 @@ result = meth_add(5, 7)
 Methods implement the logic.
 ####Naming Conventions
 * must begin with a lower-case letters only
-* use snake_case
+* use snake_case for method names
 * name must convey the purpose
-* suffix methods names with ! or ?
+* suffix methods names with 
+  * ! - Dangerous methods modifying self, like flatten!
+  * ? - Methods returning boolean values, like empty?
+* use SCREAMING_SNAKE_CASE for other constants.
+* More conventions on ruby-style-guide
 
 ####Arguments
 Arguments of a method are specific input to a method. The method performs logical operations on the arguments to deliver the desired  result.
@@ -179,3 +186,13 @@ Method chaining is a very handy technique for invoking multiple methods at once.
     end
   end
   ``` 
+  * Excercise - write code for
+```
+  > Speaker.say('hello').drink('water').output
+
+  => The speaker drinks water and says hello
+
+```
+### DRY 
+DRY is simply the acronym for "Don't repeat yourself."
+two concepts: abstraction and modularity
