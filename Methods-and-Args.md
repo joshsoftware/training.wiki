@@ -190,9 +190,13 @@ Method chaining is a very handy technique for invoking multiple methods at once.
 ```
   > Speaker.say('hello').drink('water').output
 
-  => The speaker drinks water and says hello
+  => The speaker says hello and drinks some water.
 
 ```
 ### DRY 
 DRY is simply the acronym for "Don't repeat yourself."
 two concepts: abstraction and modularity
+
+Modularity is the degree to which a system's components may be separated and recombined.
+
+Abstraction is a technique for managing complexity of computer systems. It works by establishing a level of complexity on which a person interacts with the system, suppressing the more complex details below the current level. The programmer works with an idealized interface (usually well defined) and can add additional levels of functionality that would otherwise be too complex to handle.
