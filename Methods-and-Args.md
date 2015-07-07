@@ -1,5 +1,6 @@
-<!-- 
-##Sudoku
+> "good coders code, great reuse" - Peteris Krumins, catonmat.net
+
+##Cows and Bulls
 
 * Rules and Logic
 * Approach
@@ -11,8 +12,7 @@
 * `Redability` Each piece of your solution should be single purpose and should convey the intended meaning clearly.
 * `Reusability` Someday in future you might apply an existing solution to newer problems.
 * `Comments` Comment your code, cause you cannot remember everything for too long.
--->
-> "good coders code, great reuse" - Peteris Krumins, catonmat.net
+
 
 ##Methods in Ruby
 Declaration Syntax
