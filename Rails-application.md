@@ -1,4 +1,4 @@
-# deXell - Discover Execellence
+# deXell - Discover Excellence
 
 ## Description
 deXell is a application to discover excellent players in your playing group.
