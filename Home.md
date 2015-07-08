@@ -27,7 +27,7 @@
 
 * [MVC - @spatil](MVC)
 * [Server - @spatil](Server:-Did-you-make-a-request%3F)
-* [Rake - @spatil](Rake:-Make-in-Ruby)
+* [Rack - @spatil]
 
 ### Rails ActiveModel and AREL
 
@@ -58,4 +58,4 @@
 
 * [Popular Gems - ](Popular-Gems)
 * [Security - ](Security:-Guard-your-Application)
-* [Rack Middleware - ](Rake-Middleware)
+* [Rake Middleware - ](Rake-Middleware)
