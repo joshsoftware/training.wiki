@@ -1,1 +1,1 @@
-http://edgeguides.rubyonrails.org/association_basics.html
+ 
