@@ -1,3 +1,1 @@
-- setup
-- dot_files
-- usage/shortcuts
+ 
