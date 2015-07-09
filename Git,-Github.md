@@ -17,15 +17,18 @@ Sections of a Git Repository
 Initializing a git repo
 Checking Status
 States of a file -
-* Untracted
+* Untracked
 * Modified
 * Staged
-* Commited
+* Committed
+* Checkout
 
 Checking diff, staged diffs    
 Adding files   
 Commit files   
-Checking commit history     
+Checking commit history
+Gitignore     
+Git cache
 
 Branching:
 
@@ -45,7 +48,7 @@ Adding a remote to local repo
 Clone existing repo		
 fetch, pull, push
 
-Advanced: stash, reset, fork  
+Advanced: stash, reset, fork, pull request  
 Others: gitk, alias  
 
 Ref: Git Pro Second Edition(http://git-scm.com/book/en/v2) 
