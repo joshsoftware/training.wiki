@@ -16,7 +16,7 @@
 ## Associated Topics
 
 * [Git, Github - @Lakshmi-Sharma](Git,-Github)
-* [Gems (intro) - @Lakshmi-Sharma](Gems-(intro))
+* [Gems (intro) - @sahilbhatia](Gems-(intro))
 * [Bundler - @sahilbhatia](Bundler)
 * [Debugging - ](Debugging)
 * [Sublime - @sahilbhatia](Sublime)
