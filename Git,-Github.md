@@ -48,7 +48,8 @@ Adding a remote to local repo
 Clone existing repo		
 fetch, pull, push
 
-Advanced: stash, reset, fork, pull request  
-Others: gitk, alias  
+Advanced: stash, reset
+
+Others: fork, pull request, rebase, alias  
 
 Ref: Git Pro Second Edition(http://git-scm.com/book/en/v2) 
