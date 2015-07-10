@@ -26,7 +26,7 @@ States of a file -
 Checking diff, staged diffs    
 Adding files   
 Commit files   
-Checking commit history
+Checking commit history  
 Gitignore     
 Git cache
 
