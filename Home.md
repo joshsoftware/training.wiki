@@ -11,7 +11,7 @@
 * [OOPS - @atulonruby](Object-Oriented-Concepts)
 * [Classes and Modules - @atulonruby](Classes-and-Modules)
 * [Exceptions - @adityashedge](Exceptions)
-* [Rspec/ Minitest - @anilmaurya](Rspec/Minitest)
+* [Rspec/ Minitest - @anilmaurya](Rspec-mini-test)
 
 ## Associated Topics
 
