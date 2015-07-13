@@ -1,6 +1,7 @@
 ## Why Test
   - Eliminate errors from code.
   - Catch bugs before end user do.
+  - Regression
   
 ## Testing Type
   - Manual
