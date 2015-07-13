@@ -22,4 +22,4 @@ Suppose there are 10 person in a group Person with rank 1 will have 10 point, so
 
 ## Model Diagram
 
-![](https://lh5.googleusercontent.com/-Pj1dO4cdaA_4liW3KdA_2-HZ8ZBij8GaxzZwmP08_vmgCaVSNv5rL-Ntbl7YMRsq3p2B971aeQazOU=w1342-h561-rw)
+![](https://farm1.staticflickr.com/322/19033784554_5d36c322c4_z.jpg)
