@@ -32,8 +32,9 @@
 ### Rails ActiveModel and AREL
 
 * [ORM - @spatil](ORM)
-* [Migrations - @Shwetakale](Migrations)
 * [Validations - @Shwetakale](Validations)
+* [Models - @Shwetakale](Models)
+* [Migrations - @Shwetakale](Migrations)
 * [Associations - @Shwetakale](Associations)
 * [Callbacks - @adityashedge](Callbacks)
 * [Querying - @adityashedge](Querying)
