@@ -33,7 +33,6 @@
 
 * [ORM - @spatil](ORM)
 * [Validations - @Shwetakale](Validations)
-* [Models - @Shwetakale](Models)
 * [Migrations - @Shwetakale](Migrations)
 * [Associations - @Shwetakale](Associations)
 * [Callbacks - @adityashedge](Callbacks)
