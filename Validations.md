@@ -1,11 +1,62 @@
  Validations are used to ensure that all the constraint on object are satisfied.
 
-For example, let say you have user class and you have field name. You may want length should be minimum 6 character long
+For example
+
+```ruby
+class Employee
+  attr_accessor :name, :employee_id
+
+  def initialize(employee_id, name)
+    @employee_id = employee_id
+    @name = name
+  end
+end
+
+```
+
+Now object is valid only if employee_id is not nil and minimum length of name is 6 char. 
 
 - Do above with ruby class (Validation using standard ruby class)
   - Write own instance method valid?
   - Write own instance method errors
+
+```ruby
+class Employee
+  attr_accessor :name, :employee_id, :errors
+      
+  def initialize(employee_id, name)
+    @employee_id = employee_id
+    @name = name
+    @errors = {}
+  end
+
+  def valid?
+    errors[:employee_id] = "Employee id cananot be nil" if employee_id.nil? 
+    errors[:name] = "Name is too short (minimum is 6 characters)" if name.length < 6
+    errors.empty? ? true : false
+  end
+end
+```
+
 - Validation using active model without rails (with ex)
+
+```ruby
+require 'active_model'
+class Employee
+  attr_accessor :name, :employee_id
+  
+  include ActiveModel::Validations
+
+  validates :employee_id, presence: true
+  validates :name, length: { minimum: 6 }
+
+  def initialize(employee_id, name)
+    @employee_id = employee_id
+    @name = name
+  end
+end
+```
+
 - How it's easy to add validation with rails 
 
 Why we need model level validation instead of database level validation
