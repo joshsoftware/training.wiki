@@ -1,4 +1,5 @@
  - Introduction (http://guides.rubyonrails.org/routing.html)
+  - How we reach up to an action, how rails provide us way to RESTFUL routes
   - root path
   - Resource(s)
   - restricting resource routes
