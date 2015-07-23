@@ -1,1 +1,21 @@
- 
+ - Introduction (http://guides.rubyonrails.org/routing.html)
+  - root path
+  - Resource(s)
+  - restricting resource routes
+  - Nested Routes
+  - Member & Collection routes
+  
+- Namespace
+- Routing Concerns
+- Path & Url, using them in code
+- Query String
+- More stuff
+  - Define route using Dynamic routes (Non Restful routes) i.e controller#action 
+  - Define route using format
+  - Define route with name i.e 'as'
+  - Match routes
+  - Wildcard segments
+  - Overview of  
+    - Customizing Resourceful Routes
+    - redirects
+  
