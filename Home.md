@@ -44,8 +44,6 @@
 * [Routing - @swapnilchincholkar](Routing)
 * [Controllers - @swapnilchincholkar](Controllers-Structure)
 * [Views and Helpers - @swapnilchincholkar](Views-and-helpers)
-* [Session Management - @swapnilchincholkar](Session-Management)
-* [Filters - @swapnilchincholkar](Filters)
 * [Controller Testing - @swapnilchincholkar](Controller-Testing)
 
 ### Rails Assets
